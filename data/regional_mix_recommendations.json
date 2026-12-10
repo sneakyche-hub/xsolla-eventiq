@@ -1,0 +1,454 @@
+[
+  {
+    "region": "US",
+    "region_label": "US",
+    "current_event_count": 6,
+    "current_pct_of_portfolio": 0.5,
+    "current_format_split": {
+      "large_conference": 0.33,
+      "intimate_roundtable": 0.17,
+      "consumer": 0.33,
+      "hybrid": 0.17
+    },
+    "strategic_rationale": "Roundtable and invitation-only formats prove out. Expand to two and let the GDC Clubhouse model replace the booth as primary activation. Cut consumer shows.",
+    "headline_insight": "PAX East generated $4.32 per dollar spent vs. DICE Summit at $37.33. The 8.6x gap is explained by event format, not region.",
+    "optimize_focus_12mo": {
+      "event_count": 6,
+      "pct_of_portfolio": 0.46,
+      "format_split": {
+        "large_conference": 0.37,
+        "intimate_roundtable": 0.29,
+        "consumer": 0.17,
+        "hybrid": 0.19
+      },
+      "net_change_summary": "+0 events vs. current (6 to 6)"
+    },
+    "optimize_focus_24mo": {
+      "event_count": 5,
+      "pct_of_portfolio": 0.31,
+      "format_split": {
+        "large_conference": 0.4,
+        "intimate_roundtable": 0.4,
+        "consumer": 0,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "-1 events vs. current (6 to 5)"
+    },
+    "optimize_focus_36mo": {
+      "event_count": 5,
+      "pct_of_portfolio": 0.28,
+      "format_split": {
+        "large_conference": 0.4,
+        "intimate_roundtable": 0.4,
+        "consumer": 0,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "-1 events vs. current (6 to 5)"
+    },
+    "growth_mode_12mo": {
+      "event_count": 6,
+      "pct_of_portfolio": 0.33,
+      "format_split": {
+        "large_conference": 0.39,
+        "intimate_roundtable": 0.24,
+        "consumer": 0.19,
+        "hybrid": 0.19
+      },
+      "net_change_summary": "+0 events vs. current (6 to 6)"
+    },
+    "growth_mode_24mo": {
+      "event_count": 6,
+      "pct_of_portfolio": 0.3,
+      "format_split": {
+        "large_conference": 0.45,
+        "intimate_roundtable": 0.3,
+        "consumer": 0.05,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+0 events vs. current (6 to 6)"
+    },
+    "growth_mode_36mo": {
+      "event_count": 6,
+      "pct_of_portfolio": 0.27,
+      "format_split": {
+        "large_conference": 0.45,
+        "intimate_roundtable": 0.3,
+        "consumer": 0.05,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+0 events vs. current (6 to 6)"
+    },
+    "consolidate_12mo": {
+      "event_count": 4,
+      "pct_of_portfolio": 0.44,
+      "format_split": {
+        "large_conference": 0.42,
+        "intimate_roundtable": 0.26,
+        "consumer": 0.17,
+        "hybrid": 0.16
+      },
+      "net_change_summary": "-2 events vs. current (6 to 4)"
+    },
+    "consolidate_24mo": {
+      "event_count": 4,
+      "pct_of_portfolio": 0.4,
+      "format_split": {
+        "large_conference": 0.5,
+        "intimate_roundtable": 0.35,
+        "consumer": 0,
+        "hybrid": 0.15
+      },
+      "net_change_summary": "-2 events vs. current (6 to 4)"
+    },
+    "consolidate_36mo": {
+      "event_count": 4,
+      "pct_of_portfolio": 0.36,
+      "format_split": {
+        "large_conference": 0.5,
+        "intimate_roundtable": 0.35,
+        "consumer": 0,
+        "hybrid": 0.15
+      },
+      "net_change_summary": "-2 events vs. current (6 to 4)"
+    }
+  },
+  {
+    "region": "Canada",
+    "region_label": "Canada",
+    "current_event_count": 2,
+    "current_pct_of_portfolio": 0.17,
+    "current_format_split": {
+      "large_conference": 0.5,
+      "intimate_roundtable": 0,
+      "consumer": 0,
+      "hybrid": 0.5
+    },
+    "strategic_rationale": "Small, high-conversion hybrid and roundtable formats outperform. Add a Montreal publisher roundtable targeting the Ubisoft/EA/Gameloft ecosystem.",
+    "headline_insight": "PGC Toronto converts at 16.7%, the highest in the portfolio, at $72.5K total cost. Every additional Canadian roundtable starts from this baseline.",
+    "optimize_focus_12mo": {
+      "event_count": 2,
+      "pct_of_portfolio": 0.15,
+      "format_split": {
+        "large_conference": 0.25,
+        "intimate_roundtable": 0.34,
+        "consumer": 0,
+        "hybrid": 0.42
+      },
+      "net_change_summary": "+0 events vs. current (2 to 2)"
+    },
+    "optimize_focus_24mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.19,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.67,
+        "consumer": 0,
+        "hybrid": 0.33
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    },
+    "optimize_focus_36mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.17,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.67,
+        "consumer": 0,
+        "hybrid": 0.33
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    },
+    "growth_mode_12mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.17,
+      "format_split": {
+        "large_conference": 0.35,
+        "intimate_roundtable": 0.25,
+        "consumer": 0,
+        "hybrid": 0.4
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    },
+    "growth_mode_24mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.15,
+      "format_split": {
+        "large_conference": 0.2,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0.3
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    },
+    "growth_mode_36mo": {
+      "event_count": 4,
+      "pct_of_portfolio": 0.18,
+      "format_split": {
+        "large_conference": 0.2,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0.3
+      },
+      "net_change_summary": "+2 events vs. current (2 to 4)"
+    },
+    "consolidate_12mo": {
+      "event_count": 2,
+      "pct_of_portfolio": 0.22,
+      "format_split": {
+        "large_conference": 0.25,
+        "intimate_roundtable": 0.25,
+        "consumer": 0,
+        "hybrid": 0.5
+      },
+      "net_change_summary": "+0 events vs. current (2 to 2)"
+    },
+    "consolidate_24mo": {
+      "event_count": 2,
+      "pct_of_portfolio": 0.2,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0.5
+      },
+      "net_change_summary": "+0 events vs. current (2 to 2)"
+    },
+    "consolidate_36mo": {
+      "event_count": 2,
+      "pct_of_portfolio": 0.18,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0.5
+      },
+      "net_change_summary": "+0 events vs. current (2 to 2)"
+    }
+  },
+  {
+    "region": "LATAM_Brazil",
+    "region_label": "LATAM Brazil",
+    "current_event_count": 2,
+    "current_pct_of_portfolio": 0.17,
+    "current_format_split": {
+      "large_conference": 0.5,
+      "intimate_roundtable": 0,
+      "consumer": 0,
+      "hybrid": 0.5
+    },
+    "strategic_rationale": "Pipeline quality is disproportionately high relative to investment. Roundtables book ~2x the meetings per dollar of the booth. Add one more focused on payments infrastructure.",
+    "headline_insight": "Mobile monetization content converts at 34% in LATAM Brazil vs. 13% for general networking, making topic selection the single biggest lever for LATAM event ROI.",
+    "optimize_focus_12mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.23,
+      "format_split": {
+        "large_conference": 0.35,
+        "intimate_roundtable": 0.3,
+        "consumer": 0,
+        "hybrid": 0.35
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    },
+    "optimize_focus_24mo": {
+      "event_count": 5,
+      "pct_of_portfolio": 0.31,
+      "format_split": {
+        "large_conference": 0.2,
+        "intimate_roundtable": 0.6,
+        "consumer": 0,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+3 events vs. current (2 to 5)"
+    },
+    "optimize_focus_36mo": {
+      "event_count": 6,
+      "pct_of_portfolio": 0.33,
+      "format_split": {
+        "large_conference": 0.2,
+        "intimate_roundtable": 0.6,
+        "consumer": 0,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+4 events vs. current (2 to 6)"
+    },
+    "growth_mode_12mo": {
+      "event_count": 5,
+      "pct_of_portfolio": 0.28,
+      "format_split": {
+        "large_conference": 0.4,
+        "intimate_roundtable": 0.25,
+        "consumer": 0,
+        "hybrid": 0.35
+      },
+      "net_change_summary": "+3 events vs. current (2 to 5)"
+    },
+    "growth_mode_24mo": {
+      "event_count": 6,
+      "pct_of_portfolio": 0.3,
+      "format_split": {
+        "large_conference": 0.3,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+4 events vs. current (2 to 6)"
+    },
+    "growth_mode_36mo": {
+      "event_count": 7,
+      "pct_of_portfolio": 0.32,
+      "format_split": {
+        "large_conference": 0.3,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+5 events vs. current (2 to 7)"
+    },
+    "consolidate_12mo": {
+      "event_count": 2,
+      "pct_of_portfolio": 0.22,
+      "format_split": {
+        "large_conference": 0.5,
+        "intimate_roundtable": 0.25,
+        "consumer": 0,
+        "hybrid": 0.25
+      },
+      "net_change_summary": "+0 events vs. current (2 to 2)"
+    },
+    "consolidate_24mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.3,
+      "format_split": {
+        "large_conference": 0.5,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    },
+    "consolidate_36mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.27,
+      "format_split": {
+        "large_conference": 0.5,
+        "intimate_roundtable": 0.5,
+        "consumer": 0,
+        "hybrid": 0
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    }
+  },
+  {
+    "region": "LATAM_Mexico_CALA",
+    "region_label": "Mexico / CALA",
+    "current_event_count": 2,
+    "current_pct_of_portfolio": 0.17,
+    "current_format_split": {
+      "large_conference": 0,
+      "intimate_roundtable": 0,
+      "consumer": 1,
+      "hybrid": 0
+    },
+    "strategic_rationale": "Consumer shows produce volume without B2B pipeline. Replace with a mobile-focused Mexico City roundtable and keep Argentina to minimal presence.",
+    "headline_insight": "Mexico has a very large gamer base but Xsolla has near-zero B2B pipeline there today. A ~$48K mobile-focused roundtable is the cheapest market entry in the portfolio.",
+    "optimize_focus_12mo": {
+      "event_count": 2,
+      "pct_of_portfolio": 0.15,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.34,
+        "consumer": 0.5,
+        "hybrid": 0.17
+      },
+      "net_change_summary": "+0 events vs. current (2 to 2)"
+    },
+    "optimize_focus_24mo": {
+      "event_count": 3,
+      "pct_of_portfolio": 0.19,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.67,
+        "consumer": 0,
+        "hybrid": 0.33
+      },
+      "net_change_summary": "+1 events vs. current (2 to 3)"
+    },
+    "optimize_focus_36mo": {
+      "event_count": 4,
+      "pct_of_portfolio": 0.22,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.67,
+        "consumer": 0,
+        "hybrid": 0.33
+      },
+      "net_change_summary": "+2 events vs. current (2 to 4)"
+    },
+    "growth_mode_12mo": {
+      "event_count": 4,
+      "pct_of_portfolio": 0.22,
+      "format_split": {
+        "large_conference": 0.07,
+        "intimate_roundtable": 0.27,
+        "consumer": 0.55,
+        "hybrid": 0.1
+      },
+      "net_change_summary": "+2 events vs. current (2 to 4)"
+    },
+    "growth_mode_24mo": {
+      "event_count": 5,
+      "pct_of_portfolio": 0.25,
+      "format_split": {
+        "large_conference": 0.15,
+        "intimate_roundtable": 0.55,
+        "consumer": 0.1,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+3 events vs. current (2 to 5)"
+    },
+    "growth_mode_36mo": {
+      "event_count": 5,
+      "pct_of_portfolio": 0.23,
+      "format_split": {
+        "large_conference": 0.15,
+        "intimate_roundtable": 0.55,
+        "consumer": 0.1,
+        "hybrid": 0.2
+      },
+      "net_change_summary": "+3 events vs. current (2 to 5)"
+    },
+    "consolidate_12mo": {
+      "event_count": 1,
+      "pct_of_portfolio": 0.11,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 0.5,
+        "consumer": 0.5,
+        "hybrid": 0
+      },
+      "net_change_summary": "-1 events vs. current (2 to 1)"
+    },
+    "consolidate_24mo": {
+      "event_count": 1,
+      "pct_of_portfolio": 0.1,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 1,
+        "consumer": 0,
+        "hybrid": 0
+      },
+      "net_change_summary": "-1 events vs. current (2 to 1)"
+    },
+    "consolidate_36mo": {
+      "event_count": 2,
+      "pct_of_portfolio": 0.18,
+      "format_split": {
+        "large_conference": 0,
+        "intimate_roundtable": 1,
+        "consumer": 0,
+        "hybrid": 0
+      },
+      "net_change_summary": "+0 events vs. current (2 to 2)"
+    }
+  }
+]

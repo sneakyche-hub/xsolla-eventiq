@@ -1,0 +1,1002 @@
+[
+  {
+    "attendee_id": "gamescom_latam_2026_att001",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Paula Rodriguez",
+    "email": "paula@lumenstudios.io",
+    "company": "LumenStudios Inc.",
+    "title": "Mobile Growth Lead",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att011",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Riley Martinez",
+    "email": "riley.martinez@riftforge.com",
+    "company": "RiftForge",
+    "title": "Head of Live Ops",
+    "region": "LATAM-Mexico",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att002",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Grace Carter",
+    "email": "grace@sableentertainment.io",
+    "company": "SableEntertainment Inc.",
+    "title": "Mobile Growth Lead",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att019",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Hannah Santos",
+    "email": "hannah.santos@tidalworks.com",
+    "company": "TidalWorks",
+    "title": "Game Producer",
+    "region": "LATAM-Mexico",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att040",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Isabella Santos",
+    "email": "isabella.santos@vertexcollective.com",
+    "company": "VertexCollective",
+    "title": "Head of Monetization",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att016",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Noah Silva",
+    "email": "noah.silva@quantumplay.com",
+    "company": "QuantumPlay",
+    "title": "Head of Acquisitions",
+    "region": "LATAM-Mexico",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att026",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Maya Nakamura",
+    "email": "maya.nakamura@quantumplay.com",
+    "company": "QuantumPlay",
+    "title": "Head of Monetization",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att017",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Priya Cohen",
+    "email": "priya.cohen@cobaltinteractive.com",
+    "company": "CobaltInteractive",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att038",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Ana Medina",
+    "email": "ana.medina@junipergames.com",
+    "company": "JuniperGames",
+    "title": "Head of User Acquisition",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att024",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Avery Hernandez",
+    "email": "avery.hernandez@parallaxdigital.com",
+    "company": "ParallaxDigital",
+    "title": "Publishing Manager",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att030",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Simon Navarro",
+    "email": "simon.navarro@quantumplay.com",
+    "company": "QuantumPlay",
+    "title": "VP Business Development",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att034",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Marco Reed",
+    "email": "marco.reed@novagames.com",
+    "company": "NovaGames",
+    "title": "Head of User Acquisition",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att018",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Andres Pereira",
+    "email": "andres.pereira@vertexcollective.com",
+    "company": "VertexCollective",
+    "title": "Mobile Growth Lead",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att012",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Riley Oliveira",
+    "email": "riley.oliveira@harborstudios.com",
+    "company": "HarborStudios",
+    "title": "CTO",
+    "region": "LATAM-Brazil",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att015",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Valentina Fernandez",
+    "email": "valentina.fernandez@sableentertainment.com",
+    "company": "SableEntertainment",
+    "title": "Studio Head",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att008",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Jules Oliveira",
+    "email": "jules.oliveira@emberdigital.com",
+    "company": "EmberDigital",
+    "title": "Mobile Growth Lead",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att025",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Isabella Fernandez",
+    "email": "isabella.fernandez@novaworks.com",
+    "company": "NovaWorks",
+    "title": "Publishing Manager",
+    "region": "LATAM-Mexico",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att028",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Nina Torres",
+    "email": "nina.torres@atlasstudios.com",
+    "company": "AtlasStudios",
+    "title": "Studio Head",
+    "region": "LATAM-Mexico",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att029",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Ethan Lavoie",
+    "email": "ethan.lavoie@sableinteractive.com",
+    "company": "SableInteractive",
+    "title": "Head of User Acquisition",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att005",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Marc Lopez",
+    "email": "marc.lopez@tidalworks.com",
+    "company": "TidalWorks",
+    "title": "VP Business Development",
+    "region": "LATAM-Mexico",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att003",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Lucia Gonzalez",
+    "email": "lucia.gonzalez@juniperstudios.com",
+    "company": "JuniperStudios",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att020",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Hannah Navarro",
+    "email": "hannah.navarro@lumenworks.com",
+    "company": "LumenWorks",
+    "title": "Publishing Manager",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att006",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Grace Patel",
+    "email": "grace.patel@mosaicentertainment.com",
+    "company": "MosaicEntertainment",
+    "title": "VP Business Development",
+    "region": "LATAM-Mexico",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att007",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Ana Rodriguez",
+    "email": "ana.rodriguez@quantumlabs.com",
+    "company": "QuantumLabs",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att031",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Isabella Duarte",
+    "email": "isabella.duarte@sableentertainment.com",
+    "company": "SableEntertainment",
+    "title": "CTO",
+    "region": "LATAM-Brazil",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att033",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Amelie Oliveira",
+    "email": "amelie.oliveira@mosaicstudios.com",
+    "company": "MosaicStudios",
+    "title": "VP Business Development",
+    "region": "LATAM-Mexico",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att004",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Grace Sullivan",
+    "email": "grace.sullivan@atlasstudios.com",
+    "company": "AtlasStudios",
+    "title": "VP Business Development",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att021",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Tariq Brooks",
+    "email": "tariq.brooks@emberforge.com",
+    "company": "EmberForge",
+    "title": "Publishing Manager",
+    "region": "LATAM-Mexico",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att013",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Maya Lavoie",
+    "email": "maya.lavoie@quantumplay.com",
+    "company": "QuantumPlay",
+    "title": "Mobile Growth Lead",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att009",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Nina Moreno",
+    "email": "nina.moreno@mosaicentertainment.com",
+    "company": "MosaicEntertainment",
+    "title": "Mobile Growth Lead",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att035",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Sofia Pereira",
+    "email": "sofia.pereira@vertexworks.com",
+    "company": "VertexWorks",
+    "title": "Head of Monetization",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att036",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Felix Hernandez",
+    "email": "felix.hernandez@juniperentertainment.com",
+    "company": "JuniperEntertainment",
+    "title": "Publishing Manager",
+    "region": "LATAM-Mexico",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att032",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Riley Reed",
+    "email": "riley.reed@novainteractive.com",
+    "company": "NovaInteractive",
+    "title": "Game Producer",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att022",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Simon Nguyen",
+    "email": "simon.nguyen@echolabs.com",
+    "company": "EchoLabs",
+    "title": "Agency Partner",
+    "region": "LATAM-Mexico",
+    "industry_focus": "agency"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att039",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Claire Santos",
+    "email": "claire.santos@pixelplay.com",
+    "company": "PixelPlay",
+    "title": "Game Producer",
+    "region": "LATAM-Mexico",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att014",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Grace Walsh",
+    "email": "grace.walsh@quantuminteractive.com",
+    "company": "QuantumInteractive",
+    "title": "Game Producer",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att027",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Mariana Cohen",
+    "email": "mariana.cohen@lumenworks.com",
+    "company": "LumenWorks",
+    "title": "Director of Partnerships",
+    "region": "LATAM-Brazil",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att037",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Avery Campbell",
+    "email": "avery.campbell@tidalplay.com",
+    "company": "TidalPlay",
+    "title": "VP Business Development",
+    "region": "LATAM-Mexico",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att010",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Lucia Lopez",
+    "email": "lucia.lopez@parallaxworks.com",
+    "company": "ParallaxWorks",
+    "title": "Game Producer",
+    "region": "LATAM-Mexico",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "gamescom_latam_2026_att023",
+    "event_id": "gamescom_latam_2026",
+    "full_name": "Ana Lopez",
+    "email": "ana.lopez@sableinteractive.com",
+    "company": "SableInteractive",
+    "title": "VP Business Development",
+    "region": "LATAM-Mexico",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "mau_2025_att027",
+    "event_id": "mau_2025",
+    "full_name": "Felix Foster",
+    "email": "felix.foster@emberentertainment.com",
+    "company": "EmberEntertainment",
+    "title": "Game Producer",
+    "region": "US-East",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att047",
+    "event_id": "mau_2025",
+    "full_name": "Valentina Nguyen",
+    "email": "valentina.nguyen@kineticworks.com",
+    "company": "KineticWorks",
+    "title": "VP Business Development",
+    "region": "US-East",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att006",
+    "event_id": "mau_2025",
+    "full_name": "Carlos Duarte",
+    "email": "carlos.duarte@mosaicgames.com",
+    "company": "MosaicGames",
+    "title": "Game Producer",
+    "region": "US-West",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "mau_2025_att037",
+    "event_id": "mau_2025",
+    "full_name": "Sofia Gonzalez",
+    "email": "sofia.gonzalez@embercollective.com",
+    "company": "EmberCollective",
+    "title": "Director of Partnerships",
+    "region": "US-South",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "mau_2025_att002",
+    "event_id": "mau_2025",
+    "full_name": "Claire Medina",
+    "email": "claire@juniperlabs.io",
+    "company": "JuniperLabs Inc.",
+    "title": "Head of Acquisitions",
+    "region": "US-West",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "mau_2025_att039",
+    "event_id": "mau_2025",
+    "full_name": "Casey Santos",
+    "email": "casey.santos@pixelworks.com",
+    "company": "PixelWorks",
+    "title": "Head of Monetization",
+    "region": "US-East",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att020",
+    "event_id": "mau_2025",
+    "full_name": "Pedro Santos",
+    "email": "pedro.santos@emberworks.com",
+    "company": "EmberWorks",
+    "title": "Mobile Growth Lead",
+    "region": "US-South",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att042",
+    "event_id": "mau_2025",
+    "full_name": "Paula Sullivan",
+    "email": "paula.sullivan@tidalgames.com",
+    "company": "TidalGames",
+    "title": "Director of Partnerships",
+    "region": "US-East",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "mau_2025_att007",
+    "event_id": "mau_2025",
+    "full_name": "Kenji Nakamura",
+    "email": "kenji.nakamura@junipercollective.com",
+    "company": "JuniperCollective",
+    "title": "VP Business Development",
+    "region": "US-South",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "mau_2025_att014",
+    "event_id": "mau_2025",
+    "full_name": "Grace Fernandez",
+    "email": "grace.fernandez@pixelworks.com",
+    "company": "PixelWorks",
+    "title": "Head of Acquisitions",
+    "region": "US-East",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "mau_2025_att044",
+    "event_id": "mau_2025",
+    "full_name": "Amelie Lopez",
+    "email": "amelie.lopez@zenithplay.com",
+    "company": "ZenithPlay",
+    "title": "Head of Live Ops",
+    "region": "US-South",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "mau_2025_att010",
+    "event_id": "mau_2025",
+    "full_name": "Owen Roy",
+    "email": "owen.roy@emberworks.com",
+    "company": "EmberWorks",
+    "title": "CTO",
+    "region": "US-South",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "mau_2025_att056",
+    "event_id": "mau_2025",
+    "full_name": "Avery Gagnon",
+    "email": "avery.gagnon@tidaldigital.com",
+    "company": "TidalDigital",
+    "title": "Agency Partner",
+    "region": "US-South",
+    "industry_focus": "agency"
+  },
+  {
+    "attendee_id": "mau_2025_att012",
+    "event_id": "mau_2025",
+    "full_name": "Mariana Campbell",
+    "email": "mariana.campbell@lumenentertainment.com",
+    "company": "LumenEntertainment",
+    "title": "Studio Head",
+    "region": "US-East",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att053",
+    "event_id": "mau_2025",
+    "full_name": "Taylor Medina",
+    "email": "taylor.medina@zenithinteractive.com",
+    "company": "ZenithInteractive",
+    "title": "Head of User Acquisition",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att057",
+    "event_id": "mau_2025",
+    "full_name": "Isabella Ramirez",
+    "email": "isabella.ramirez@zenithgames.com",
+    "company": "ZenithGames",
+    "title": "Game Producer",
+    "region": "US-South",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "mau_2025_att035",
+    "event_id": "mau_2025",
+    "full_name": "Samir Patel",
+    "email": "samir.patel@emberplay.com",
+    "company": "EmberPlay",
+    "title": "VP Business Development",
+    "region": "US-West",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "mau_2025_att038",
+    "event_id": "mau_2025",
+    "full_name": "Morgan Fernandez",
+    "email": "morgan.fernandez@harborplay.com",
+    "company": "HarborPlay",
+    "title": "Business Development Director",
+    "region": "US-East",
+    "industry_focus": "agency"
+  },
+  {
+    "attendee_id": "mau_2025_att004",
+    "event_id": "mau_2025",
+    "full_name": "Owen Roy",
+    "email": "owen.roy@riftworks.com",
+    "company": "RiftWorks",
+    "title": "Indie Studio Founder",
+    "region": "US-East",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att058",
+    "event_id": "mau_2025",
+    "full_name": "Isabella Alvarez",
+    "email": "isabella.alvarez@quantumworks.com",
+    "company": "QuantumWorks",
+    "title": "Agency Partner",
+    "region": "US-South",
+    "industry_focus": "agency"
+  },
+  {
+    "attendee_id": "mau_2025_att015",
+    "event_id": "mau_2025",
+    "full_name": "Taylor Gagnon",
+    "email": "taylor.gagnon@atlascollective.com",
+    "company": "AtlasCollective",
+    "title": "Indie Studio Founder",
+    "region": "US-West",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att054",
+    "event_id": "mau_2025",
+    "full_name": "Owen Torres",
+    "email": "owen.torres@lumenlabs.com",
+    "company": "LumenLabs",
+    "title": "Publishing Manager",
+    "region": "US-South",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "mau_2025_att028",
+    "event_id": "mau_2025",
+    "full_name": "Nina Cohen",
+    "email": "nina.cohen@zenithlabs.com",
+    "company": "ZenithLabs",
+    "title": "Indie Studio Founder",
+    "region": "US-West",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att050",
+    "event_id": "mau_2025",
+    "full_name": "Chloe Sullivan",
+    "email": "chloe.sullivan@orbitcollective.com",
+    "company": "OrbitCollective",
+    "title": "Creative Director & Co-Founder",
+    "region": "US-East",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att029",
+    "event_id": "mau_2025",
+    "full_name": "Kenji Moreno",
+    "email": "kenji.moreno@orbitgames.com",
+    "company": "OrbitGames",
+    "title": "Publishing Manager",
+    "region": "US-West",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "mau_2025_att043",
+    "event_id": "mau_2025",
+    "full_name": "Jules Brooks",
+    "email": "jules.brooks@vertexentertainment.com",
+    "company": "VertexEntertainment",
+    "title": "Head of User Acquisition",
+    "region": "US-East",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att011",
+    "event_id": "mau_2025",
+    "full_name": "Thiago Alvarez",
+    "email": "thiago.alvarez@sableworks.com",
+    "company": "SableWorks",
+    "title": "Head of Live Ops",
+    "region": "US-East",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "mau_2025_att019",
+    "event_id": "mau_2025",
+    "full_name": "Kenji Duarte",
+    "email": "kenji.duarte@tidalentertainment.com",
+    "company": "TidalEntertainment",
+    "title": "Head of User Acquisition",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att001",
+    "event_id": "mau_2025",
+    "full_name": "Nina Hernandez",
+    "email": "nina@orbitgames.io",
+    "company": "OrbitGames Inc.",
+    "title": "VP Business Development",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att030",
+    "event_id": "mau_2025",
+    "full_name": "Nina Lopez",
+    "email": "nina.lopez@echogames.com",
+    "company": "EchoGames",
+    "title": "Head of User Acquisition",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att033",
+    "event_id": "mau_2025",
+    "full_name": "Tariq Reed",
+    "email": "tariq.reed@zenithdigital.com",
+    "company": "ZenithDigital",
+    "title": "Studio Head",
+    "region": "US-West",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att025",
+    "event_id": "mau_2025",
+    "full_name": "Nina Rodriguez",
+    "email": "nina.rodriguez@novastudios.com",
+    "company": "NovaStudios",
+    "title": "Game Producer",
+    "region": "US-East",
+    "industry_focus": "pc_console"
+  },
+  {
+    "attendee_id": "mau_2025_att032",
+    "event_id": "mau_2025",
+    "full_name": "Isabella Patel",
+    "email": "isabella.patel@sableworks.com",
+    "company": "SableWorks",
+    "title": "Head of User Acquisition",
+    "region": "US-East",
+    "industry_focus": "agency"
+  },
+  {
+    "attendee_id": "mau_2025_att036",
+    "event_id": "mau_2025",
+    "full_name": "Camila Lavoie",
+    "email": "camila.lavoie@fablegames.com",
+    "company": "FableGames",
+    "title": "Mobile Growth Lead",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att041",
+    "event_id": "mau_2025",
+    "full_name": "Fernanda Brooks",
+    "email": "fernanda.brooks@parallaxinteractive.com",
+    "company": "ParallaxInteractive",
+    "title": "Growth Marketing Manager",
+    "region": "US-South",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att003",
+    "event_id": "mau_2025",
+    "full_name": "Thiago Brooks",
+    "email": "thiago.brooks@novaplay.com",
+    "company": "NovaPlay",
+    "title": "VP Business Development",
+    "region": "US-West",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "mau_2025_att059",
+    "event_id": "mau_2025",
+    "full_name": "Zoe Carter",
+    "email": "zoe.carter@novastudios.com",
+    "company": "NovaStudios",
+    "title": "Head of Acquisitions",
+    "region": "US-East",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "mau_2025_att021",
+    "event_id": "mau_2025",
+    "full_name": "Elise Bennett",
+    "email": "elise.bennett@novaplay.com",
+    "company": "NovaPlay",
+    "title": "Agency Partner",
+    "region": "US-West",
+    "industry_focus": "agency"
+  },
+  {
+    "attendee_id": "mau_2025_att040",
+    "event_id": "mau_2025",
+    "full_name": "Marc Rodriguez",
+    "email": "marc.rodriguez@echodigital.com",
+    "company": "EchoDigital",
+    "title": "Studio Head",
+    "region": "US-East",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att024",
+    "event_id": "mau_2025",
+    "full_name": "Marc Costa",
+    "email": "marc.costa@quantumgames.com",
+    "company": "QuantumGames",
+    "title": "CTO",
+    "region": "US-South",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "mau_2025_att055",
+    "event_id": "mau_2025",
+    "full_name": "Felix Pereira",
+    "email": "felix.pereira@quantumgames.com",
+    "company": "QuantumGames",
+    "title": "Director of Partnerships",
+    "region": "US-South",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "mau_2025_att048",
+    "event_id": "mau_2025",
+    "full_name": "Tariq Pereira",
+    "email": "tariq.pereira@atlasinteractive.com",
+    "company": "AtlasInteractive",
+    "title": "Payments Product Lead",
+    "region": "US-West",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "mau_2025_att060",
+    "event_id": "mau_2025",
+    "full_name": "Ethan Lopez",
+    "email": "ethan.lopez@echogames.com",
+    "company": "EchoGames",
+    "title": "Creative Director & Co-Founder",
+    "region": "US-West",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att016",
+    "event_id": "mau_2025",
+    "full_name": "Daniela Brooks",
+    "email": "daniela.brooks@novaplay.com",
+    "company": "NovaPlay",
+    "title": "VP Business Development",
+    "region": "US-West",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "mau_2025_att018",
+    "event_id": "mau_2025",
+    "full_name": "Paula Lavoie",
+    "email": "paula.lavoie@quantumdigital.com",
+    "company": "QuantumDigital",
+    "title": "VP Business Development",
+    "region": "US-East",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att017",
+    "event_id": "mau_2025",
+    "full_name": "Claire Patel",
+    "email": "claire.patel@sablegames.com",
+    "company": "SableGames",
+    "title": "Studio Head",
+    "region": "US-West",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att023",
+    "event_id": "mau_2025",
+    "full_name": "Diego Brooks",
+    "email": "diego.brooks@pixelstudios.com",
+    "company": "PixelStudios",
+    "title": "Mobile Growth Lead",
+    "region": "US-East",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att046",
+    "event_id": "mau_2025",
+    "full_name": "Jules Moreno",
+    "email": "jules.moreno@riftdigital.com",
+    "company": "RiftDigital",
+    "title": "VP Business Development",
+    "region": "US-South",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att022",
+    "event_id": "mau_2025",
+    "full_name": "Andres Campbell",
+    "email": "andres.campbell@fableplay.com",
+    "company": "FablePlay",
+    "title": "Growth Marketing Manager",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att051",
+    "event_id": "mau_2025",
+    "full_name": "Felix Lavoie",
+    "email": "felix.lavoie@tidallabs.com",
+    "company": "TidalLabs",
+    "title": "Head of User Acquisition",
+    "region": "US-East",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att034",
+    "event_id": "mau_2025",
+    "full_name": "Grace Bennett",
+    "email": "grace.bennett@cobaltentertainment.com",
+    "company": "CobaltEntertainment",
+    "title": "Studio Head",
+    "region": "US-West",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att008",
+    "event_id": "mau_2025",
+    "full_name": "Maya Oliveira",
+    "email": "maya.oliveira@harborentertainment.com",
+    "company": "HarborEntertainment",
+    "title": "Growth Marketing Manager",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att009",
+    "event_id": "mau_2025",
+    "full_name": "Zoe Ramirez",
+    "email": "zoe.ramirez@harborplay.com",
+    "company": "HarborPlay",
+    "title": "Indie Studio Founder",
+    "region": "US-East",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "mau_2025_att031",
+    "event_id": "mau_2025",
+    "full_name": "Avery Duarte",
+    "email": "avery.duarte@orbitentertainment.com",
+    "company": "OrbitEntertainment",
+    "title": "VP Business Development",
+    "region": "US-West",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "mau_2025_att005",
+    "event_id": "mau_2025",
+    "full_name": "Morgan Kim",
+    "email": "morgan.kim@echodigital.com",
+    "company": "EchoDigital",
+    "title": "Mobile Growth Lead",
+    "region": "US-East",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att049",
+    "event_id": "mau_2025",
+    "full_name": "Maya Nakamura",
+    "email": "maya.nakamura@emberstudios.com",
+    "company": "EmberStudios",
+    "title": "VP Business Development",
+    "region": "US-West",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att052",
+    "event_id": "mau_2025",
+    "full_name": "Mateo Reed",
+    "email": "mateo.reed@fabledigital.com",
+    "company": "FableDigital",
+    "title": "Growth Marketing Manager",
+    "region": "US-South",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att045",
+    "event_id": "mau_2025",
+    "full_name": "Noah Foster",
+    "email": "noah.foster@lumenlabs.com",
+    "company": "LumenLabs",
+    "title": "Head of Monetization",
+    "region": "US-South",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "mau_2025_att013",
+    "event_id": "mau_2025",
+    "full_name": "Daniela Foster",
+    "email": "daniela.foster@mosaicworks.com",
+    "company": "MosaicWorks",
+    "title": "VP Business Development",
+    "region": "US-West",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "mau_2025_att026",
+    "event_id": "mau_2025",
+    "full_name": "Diego Nguyen",
+    "email": "diego.nguyen@zenithlabs.com",
+    "company": "ZenithLabs",
+    "title": "Director of Partnerships",
+    "region": "US-West",
+    "industry_focus": "publisher"
+  }
+]

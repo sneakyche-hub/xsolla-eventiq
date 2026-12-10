@@ -1,0 +1,1145 @@
+[
+  {
+    "program_id": "prog001",
+    "event_id": "gamescom_latam_2026",
+    "session_title": "Hybrid Monetization Playbooks for LATAM Studios",
+    "session_type": "workshop",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "gamescom_latam_2026_a1",
+    "status": "confirmed",
+    "rationale": "34% meeting conversion for Mobile Monetization in LATAM Brazil across 4 tracked events. Top-performing pairing, so lead with it.",
+    "speaker_archetypes": [
+      "Head of Monetization at a Brazilian mobile studio",
+      "Xsolla Web Shop product lead"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c075",
+        "name": "Priya Foster",
+        "company": "SableEntertainment",
+        "title": "VP Business Development"
+      },
+      {
+        "contact_id": "c076",
+        "name": "Amelie Lavoie",
+        "company": "SableEntertainment",
+        "title": "Head of Live Ops"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.34
+  },
+  {
+    "program_id": "prog002",
+    "event_id": "gamescom_latam_2026",
+    "session_title": "Closing the LATAM Payments Gap: From Pix to Global Commerce",
+    "session_type": "keynote",
+    "topic_category": "technical_infrastructure",
+    "topic_tags": [
+      "tech infrastructure"
+    ],
+    "activation_id": "gamescom_latam_2026_a1",
+    "status": "suggested",
+    "rationale": "25% meeting conversion for Tech Infrastructure in LATAM Brazil across 4 tracked events. Reliable supporting session.",
+    "speaker_archetypes": [
+      "Payments infrastructure CTO",
+      "Brazil fintech partner"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c077",
+        "name": "Daniela Murphy",
+        "company": "SableEntertainment",
+        "title": "Creative Director & Co-Founder"
+      },
+      {
+        "contact_id": "c078",
+        "name": "Grace Carter",
+        "company": "SableEntertainment",
+        "title": "Mobile Growth Lead"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.25
+  },
+  {
+    "program_id": "prog003",
+    "event_id": "gamescom_latam_2026",
+    "session_title": "From Self-Fund to Publisher: The Brazilian Indie Deal Playbook",
+    "session_type": "panel",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "gamescom_latam_2026_a1",
+    "status": "suggested",
+    "rationale": "30% meeting conversion for Indie Publishing in LATAM Brazil across 4 tracked events. Top-performing pairing, so lead with it.",
+    "speaker_archetypes": [
+      "Indie studio founder",
+      "Regional publishing manager"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c079",
+        "name": "Tariq Walsh",
+        "company": "NovaDigital",
+        "title": "Agency Partner"
+      },
+      {
+        "contact_id": "c080",
+        "name": "Owen Roy",
+        "company": "SableEntertainment",
+        "title": "VP Business Development"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.3
+  },
+  {
+    "program_id": "prog004",
+    "event_id": "big_festival_2026",
+    "session_title": "Publisher Deal Math: What Brazilian Indies Need to Know in 2026",
+    "session_type": "workshop",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "big_festival_2026_a1",
+    "status": "suggested",
+    "rationale": "30% meeting conversion for Indie Publishing in LATAM Brazil across 4 tracked events. Top-performing pairing, so lead with it.",
+    "speaker_archetypes": [
+      "Publishing manager",
+      "Indie studio founder"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c075",
+        "name": "Priya Foster",
+        "company": "SableEntertainment",
+        "title": "VP Business Development"
+      },
+      {
+        "contact_id": "c076",
+        "name": "Amelie Lavoie",
+        "company": "SableEntertainment",
+        "title": "Head of Live Ops"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.3
+  },
+  {
+    "program_id": "prog005",
+    "event_id": "big_festival_2026",
+    "session_title": "Indie Monetization: Beyond Premium Pricing",
+    "session_type": "panel",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "big_festival_2026_a1",
+    "status": "suggested",
+    "rationale": "34% meeting conversion for Mobile Monetization in LATAM Brazil across 4 tracked events. Top-performing pairing, so lead with it.",
+    "speaker_archetypes": [
+      "Head of Monetization",
+      "Indie founder with F2P pivot"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c077",
+        "name": "Daniela Murphy",
+        "company": "SableEntertainment",
+        "title": "Creative Director & Co-Founder"
+      },
+      {
+        "contact_id": "c078",
+        "name": "Grace Carter",
+        "company": "SableEntertainment",
+        "title": "Mobile Growth Lead"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.34
+  },
+  {
+    "program_id": "prog006",
+    "event_id": "mau_2026",
+    "session_title": "UA After IDFA: What Still Works in 2026",
+    "session_type": "panel",
+    "topic_category": "ua_growth",
+    "topic_tags": [
+      "ua / growth"
+    ],
+    "activation_id": "mau_2026_a1",
+    "status": "suggested",
+    "rationale": "31% meeting conversion for UA / Growth in US across 5 tracked events. Top-performing pairing, so lead with it.",
+    "speaker_archetypes": [
+      "Head of User Acquisition",
+      "Mobile growth agency lead"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c001",
+        "name": "Carlos Duarte",
+        "company": "MosaicGames",
+        "title": "Game Producer"
+      },
+      {
+        "contact_id": "c002",
+        "name": "Thiago Brooks",
+        "company": "NovaPlay",
+        "title": "VP Business Development"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.31
+  },
+  {
+    "program_id": "prog007",
+    "event_id": "mau_2026",
+    "session_title": "Direct-to-Consumer Web Shops for Mobile Games",
+    "session_type": "keynote",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "mau_2026_a1",
+    "status": "suggested",
+    "rationale": "22% meeting conversion for Mobile Monetization in US across 5 tracked events. Reliable supporting session.",
+    "speaker_archetypes": [
+      "Mobile studio VP BD",
+      "Xsolla D2C product lead"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c003",
+        "name": "Elise Bennett",
+        "company": "NovaPlay",
+        "title": "Agency Partner"
+      },
+      {
+        "contact_id": "c004",
+        "name": "Daniela Reed",
+        "company": "FableGames",
+        "title": "Head of User Acquisition"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.22
+  },
+  {
+    "program_id": "prog008",
+    "event_id": "mau_2026",
+    "session_title": "Payments and Compliance at Scale",
+    "session_type": "roundtable",
+    "topic_category": "technical_infrastructure",
+    "topic_tags": [
+      "tech infrastructure"
+    ],
+    "activation_id": "mau_2026_a1",
+    "status": "suggested",
+    "rationale": "20% meeting conversion for Tech Infrastructure in US across 5 tracked events. Reliable supporting session.",
+    "speaker_archetypes": [
+      "Platform CTO",
+      "Payments product lead"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c005",
+        "name": "Claire Patel",
+        "company": "SableGames",
+        "title": "Studio Head"
+      },
+      {
+        "contact_id": "c006",
+        "name": "Avery Duarte",
+        "company": "OrbitEntertainment",
+        "title": "VP Business Development"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.2
+  },
+  {
+    "program_id": "prog009",
+    "event_id": "pgc_toronto_2026",
+    "session_title": "Canadian Studios Going Global: Monetization at Scale",
+    "session_type": "panel",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "pgc_toronto_2026_a1",
+    "status": "suggested",
+    "rationale": "24% meeting conversion for Mobile Monetization in Canada across 3 tracked events. Reliable supporting session.",
+    "speaker_archetypes": [
+      "Studio head, Toronto",
+      "Publishing manager"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c053",
+        "name": "Nina Torres",
+        "company": "MosaicInteractive",
+        "title": "Creative Director & Co-Founder"
+      },
+      {
+        "contact_id": "c054",
+        "name": "Kenji Torres",
+        "company": "SableCollective",
+        "title": "Director of Partnerships"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.24
+  },
+  {
+    "program_id": "prog010",
+    "event_id": "pgc_toronto_2026",
+    "session_title": "Live Ops and Web Offers for Mid-Core Mobile",
+    "session_type": "roundtable",
+    "topic_category": "ua_growth",
+    "topic_tags": [
+      "ua / growth"
+    ],
+    "activation_id": "pgc_toronto_2026_a1",
+    "status": "suggested",
+    "rationale": "22% meeting conversion for UA / Growth in Canada across 3 tracked events. Reliable supporting session.",
+    "speaker_archetypes": [
+      "Head of Live Ops",
+      "Growth lead"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c055",
+        "name": "Dylan Duarte",
+        "company": "SableCollective",
+        "title": "Head of User Acquisition"
+      },
+      {
+        "contact_id": "c056",
+        "name": "Morgan Campbell",
+        "company": "MosaicDigital",
+        "title": "Indie Studio Founder"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.22
+  },
+  {
+    "program_id": "prog011",
+    "event_id": "pgc_toronto_2026",
+    "session_title": "Publisher Roundtable: Funding Mobile in 2026",
+    "session_type": "roundtable",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "pgc_toronto_2026_a1",
+    "status": "suggested",
+    "rationale": "21% meeting conversion for Indie Publishing in Canada across 3 tracked events. Reliable supporting session.",
+    "speaker_archetypes": [
+      "Publisher partner",
+      "Indie studio founder"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c057",
+        "name": "Riley Alvarez",
+        "company": "MosaicInteractive",
+        "title": "Growth Marketing Manager"
+      },
+      {
+        "contact_id": "c059",
+        "name": "Pedro Bouchard",
+        "company": "VertexLabs",
+        "title": "Director of Partnerships"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.21
+  },
+  {
+    "program_id": "prog012",
+    "event_id": "wig_panel_2026",
+    "session_title": "Building Sustainable Studios: Leadership and Funding",
+    "session_type": "panel",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "wig_panel_2026_a1",
+    "status": "suggested",
+    "rationale": "9% meeting conversion for General Networking in US across 5 tracked events. Treat as a test slot and measure follow-up meetings.",
+    "speaker_archetypes": [
+      "Women in Games board member",
+      "Studio head",
+      "Xsolla leader"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c001",
+        "name": "Carlos Duarte",
+        "company": "MosaicGames",
+        "title": "Game Producer"
+      },
+      {
+        "contact_id": "c002",
+        "name": "Thiago Brooks",
+        "company": "NovaPlay",
+        "title": "VP Business Development"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.09
+  },
+  {
+    "program_id": "prog013",
+    "event_id": "pax_west_2026",
+    "session_title": "Consumer Showfloor Presence (under review)",
+    "session_type": "panel",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "pax_west_2026_a1",
+    "status": "suggested",
+    "rationale": "9% meeting conversion for General Networking in US across 5 tracked events. Treat as a test slot and measure follow-up meetings.",
+    "speaker_archetypes": [
+      "Xsolla community lead"
+    ],
+    "suggested_speakers": [
+      {
+        "contact_id": "c001",
+        "name": "Carlos Duarte",
+        "company": "MosaicGames",
+        "title": "Game Producer"
+      },
+      {
+        "contact_id": "c002",
+        "name": "Thiago Brooks",
+        "company": "NovaPlay",
+        "title": "VP Business Development"
+      }
+    ],
+    "confirmed_speakers": [],
+    "ai_generated": true,
+    "trend_sources": [],
+    "research_status": "pending_web_research",
+    "expected_conversion_rate": 0.09
+  },
+  {
+    "program_id": "prog014",
+    "event_id": "dice_2025",
+    "session_title": "Executive Fireside: The Future of Game Payments",
+    "session_type": "keynote",
+    "topic_category": "technical_infrastructure",
+    "topic_tags": [
+      "tech infrastructure"
+    ],
+    "activation_id": "dice_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 300,
+    "attendance": 271,
+    "engagement_score": 8.8,
+    "speaker_rating": 4.7,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog015",
+    "event_id": "dice_2025",
+    "session_title": "Invite-Only: Platform Fees and Direct-to-Consumer",
+    "session_type": "roundtable",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "dice_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 21,
+    "engagement_score": 8.5,
+    "speaker_rating": 5,
+    "post_session_meetings": 7
+  },
+  {
+    "program_id": "prog016",
+    "event_id": "dice_2025",
+    "session_title": "CEO Dinner Table Talks",
+    "session_type": "roundtable",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "dice_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Diego Fontana"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 22,
+    "engagement_score": 9.3,
+    "speaker_rating": 4.7,
+    "post_session_meetings": 8
+  },
+  {
+    "program_id": "prog017",
+    "event_id": "gdc_2025",
+    "session_title": "Web Shops and the New Rules of Game Commerce",
+    "session_type": "panel",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "gdc_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 137,
+    "engagement_score": 9,
+    "speaker_rating": 4.3,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog018",
+    "event_id": "gdc_2025",
+    "session_title": "Payments Infrastructure for Global Launches",
+    "session_type": "workshop",
+    "topic_category": "technical_infrastructure",
+    "topic_tags": [
+      "tech infrastructure"
+    ],
+    "activation_id": "gdc_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 60,
+    "attendance": 54,
+    "engagement_score": 8.6,
+    "speaker_rating": 4.2,
+    "post_session_meetings": 6
+  },
+  {
+    "program_id": "prog019",
+    "event_id": "gdc_2025",
+    "session_title": "Clubhouse: Publisher Open Mic",
+    "session_type": "roundtable",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "gdc_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Diego Fontana"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 22,
+    "engagement_score": 9.2,
+    "speaker_rating": 4.6,
+    "post_session_meetings": 8
+  },
+  {
+    "program_id": "prog020",
+    "event_id": "gdc_2025",
+    "session_title": "Clubhouse: UA Playbooks",
+    "session_type": "panel",
+    "topic_category": "ua_growth",
+    "topic_tags": [
+      "ua / growth"
+    ],
+    "activation_id": "gdc_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Hannah Cole"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 134,
+    "engagement_score": 8.6,
+    "speaker_rating": 4.2,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog021",
+    "event_id": "mau_2025",
+    "session_title": "Mobile UA in a Post-IDFA World",
+    "session_type": "panel",
+    "topic_category": "ua_growth",
+    "topic_tags": [
+      "ua / growth"
+    ],
+    "activation_id": "mau_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 138,
+    "engagement_score": 9.3,
+    "speaker_rating": 4.5,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog022",
+    "event_id": "mau_2025",
+    "session_title": "D2C Web Shops for Mobile",
+    "session_type": "keynote",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "mau_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 300,
+    "attendance": 278,
+    "engagement_score": 9.4,
+    "speaker_rating": 4.7,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog023",
+    "event_id": "mau_2025",
+    "session_title": "Live Ops Offers That Convert",
+    "session_type": "workshop",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "mau_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Diego Fontana"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 60,
+    "attendance": 53,
+    "engagement_score": 8.5,
+    "speaker_rating": 4.6,
+    "post_session_meetings": 5
+  },
+  {
+    "program_id": "prog024",
+    "event_id": "mau_2025",
+    "session_title": "Payments for Global Mobile Launches",
+    "session_type": "panel",
+    "topic_category": "technical_infrastructure",
+    "topic_tags": [
+      "tech infrastructure"
+    ],
+    "activation_id": "mau_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Hannah Cole"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 133,
+    "engagement_score": 8.4,
+    "speaker_rating": 4.7,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog025",
+    "event_id": "mau_2025",
+    "session_title": "Growth Happy Hour Lightning Talks",
+    "session_type": "roundtable",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "mau_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Tomas Reyes"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 22,
+    "engagement_score": 8.7,
+    "speaker_rating": 4.5,
+    "post_session_meetings": 8
+  },
+  {
+    "program_id": "prog026",
+    "event_id": "gamescom_latam_2025",
+    "session_title": "Monetization Workshop for LATAM Mobile",
+    "session_type": "workshop",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "gamescom_latam_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 60,
+    "attendance": 55,
+    "engagement_score": 9,
+    "speaker_rating": 4.5,
+    "post_session_meetings": 6
+  },
+  {
+    "program_id": "prog027",
+    "event_id": "gamescom_latam_2025",
+    "session_title": "Brazil Mobile Roundtable",
+    "session_type": "roundtable",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "gamescom_latam_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 21,
+    "engagement_score": 8.5,
+    "speaker_rating": 4.4,
+    "post_session_meetings": 7
+  },
+  {
+    "program_id": "prog028",
+    "event_id": "gamescom_latam_2025",
+    "session_title": "Local Payments: Pix and Beyond",
+    "session_type": "panel",
+    "topic_category": "technical_infrastructure",
+    "topic_tags": [
+      "tech infrastructure"
+    ],
+    "activation_id": "gamescom_latam_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Diego Fontana"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 135,
+    "engagement_score": 8.8,
+    "speaker_rating": 4.5,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog029",
+    "event_id": "pgc_toronto_2025",
+    "session_title": "Monetization at Scale for Canadian Studios",
+    "session_type": "panel",
+    "topic_category": "mobile_monetization",
+    "topic_tags": [
+      "mobile monetization"
+    ],
+    "activation_id": "pgc_toronto_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 133,
+    "engagement_score": 8.4,
+    "speaker_rating": 4.5,
+    "post_session_meetings": 4
+  },
+  {
+    "program_id": "prog030",
+    "event_id": "pgc_toronto_2025",
+    "session_title": "Publisher Roundtable",
+    "session_type": "roundtable",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "pgc_toronto_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 22,
+    "engagement_score": 8.9,
+    "speaker_rating": 4.7,
+    "post_session_meetings": 8
+  },
+  {
+    "program_id": "prog031",
+    "event_id": "big_festival_2025",
+    "session_title": "Funding Paths for Brazilian Indies",
+    "session_type": "workshop",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "big_festival_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 60,
+    "attendance": 53,
+    "engagement_score": 8.2,
+    "speaker_rating": 4.4,
+    "post_session_meetings": 5
+  },
+  {
+    "program_id": "prog032",
+    "event_id": "big_festival_2025",
+    "session_title": "Publisher Brunch Conversations",
+    "session_type": "roundtable",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "big_festival_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 21,
+    "engagement_score": 8.5,
+    "speaker_rating": 4.4,
+    "post_session_meetings": 7
+  },
+  {
+    "program_id": "prog033",
+    "event_id": "gamesbeat_2025",
+    "session_title": "AI in Game Development: Hype vs. ROI",
+    "session_type": "panel",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "gamesbeat_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 129,
+    "engagement_score": 7.7,
+    "speaker_rating": 4.2,
+    "post_session_meetings": 3
+  },
+  {
+    "program_id": "prog034",
+    "event_id": "gamesbeat_2025",
+    "session_title": "Founders Dinner",
+    "session_type": "roundtable",
+    "topic_category": "indie_publishing",
+    "topic_tags": [
+      "indie publishing"
+    ],
+    "activation_id": "gamesbeat_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 20,
+    "engagement_score": 7.6,
+    "speaker_rating": 4,
+    "post_session_meetings": 6
+  },
+  {
+    "program_id": "prog035",
+    "event_id": "pax_east_2025",
+    "session_title": "Community Stage Talk",
+    "session_type": "panel",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "pax_east_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 119,
+    "engagement_score": 6,
+    "speaker_rating": 3.5,
+    "post_session_meetings": 2
+  },
+  {
+    "program_id": "prog036",
+    "event_id": "pax_west_2025",
+    "session_title": "Community Stage Talk",
+    "session_type": "panel",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "pax_west_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 121,
+    "engagement_score": 6.4,
+    "speaker_rating": 3.6,
+    "post_session_meetings": 2
+  },
+  {
+    "program_id": "prog037",
+    "event_id": "migs_2025",
+    "session_title": "Studio Mixer Talks",
+    "session_type": "roundtable",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "migs_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 24,
+    "attendance": 20,
+    "engagement_score": 7,
+    "speaker_rating": 4.1,
+    "post_session_meetings": 5
+  },
+  {
+    "program_id": "prog038",
+    "event_id": "migs_2025",
+    "session_title": "Console Commerce Panel",
+    "session_type": "panel",
+    "topic_category": "aaa_publishing",
+    "topic_tags": [
+      "aaa publishing"
+    ],
+    "activation_id": "migs_2025_a2",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Priya Nair"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 126,
+    "engagement_score": 7.2,
+    "speaker_rating": 4,
+    "post_session_meetings": 3
+  },
+  {
+    "program_id": "prog039",
+    "event_id": "mexico_gs_2025",
+    "session_title": "Consumer Stage Talk",
+    "session_type": "panel",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "mexico_gs_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 113,
+    "engagement_score": 5,
+    "speaker_rating": 3.2,
+    "post_session_meetings": 1
+  },
+  {
+    "program_id": "prog040",
+    "event_id": "argentina_gs_2025",
+    "session_title": "Consumer Stage Talk",
+    "session_type": "panel",
+    "topic_category": "general_networking",
+    "topic_tags": [
+      "general networking"
+    ],
+    "activation_id": "argentina_gs_2025_a1",
+    "status": "delivered",
+    "rationale": "Delivered session. Scores below are defined in the KPI glossary.",
+    "speaker_archetypes": [],
+    "suggested_speakers": [],
+    "confirmed_speakers": [
+      "Marcus Hale"
+    ],
+    "ai_generated": false,
+    "trend_sources": [],
+    "capacity": 150,
+    "attendance": 111,
+    "engagement_score": 4.8,
+    "speaker_rating": 3,
+    "post_session_meetings": 1
+  }
+]

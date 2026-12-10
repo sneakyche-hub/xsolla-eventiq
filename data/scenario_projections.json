@@ -1,0 +1,173 @@
+[
+  {
+    "scenario": "growth_mode",
+    "scenario_label": "Growth Mode",
+    "horizon_months": 12,
+    "projected_events": 18,
+    "projected_leads": 1118,
+    "projected_pipeline_value_usd": 32141000,
+    "projected_closed_won_usd": 6107000,
+    "estimated_total_event_spend_usd": 1784000,
+    "projected_roi_multiple": 18,
+    "key_assumptions": [
+      "Increase event investment ~27% over the 12-month baseline",
+      "Front-load LATAM: add 3 Brazil and 2 Mexico/CALA events",
+      "Hire 1 additional field marketer to cover event load",
+      "New-market friction trims ROI vs. Track B"
+    ],
+    "headline": "Front-load LATAM expansion: more events, more pipeline, higher execution risk.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "growth_mode",
+    "scenario_label": "Growth Mode",
+    "horizon_months": 24,
+    "projected_events": 38,
+    "projected_leads": 2460,
+    "projected_pipeline_value_usd": 70711000,
+    "projected_closed_won_usd": 13435000,
+    "estimated_total_event_spend_usd": 3746000,
+    "projected_roi_multiple": 18.9,
+    "key_assumptions": [
+      "Increase event investment ~27% over the 12-month baseline",
+      "Front-load LATAM: add 3 Brazil and 2 Mexico/CALA events",
+      "Hire 1 additional field marketer to cover event load",
+      "New-market friction trims ROI vs. Track B"
+    ],
+    "headline": "Front-load LATAM expansion: more events, more pipeline, higher execution risk.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "growth_mode",
+    "scenario_label": "Growth Mode",
+    "horizon_months": 36,
+    "projected_events": 60,
+    "projected_leads": 3913,
+    "projected_pipeline_value_usd": 112494000,
+    "projected_closed_won_usd": 21374000,
+    "estimated_total_event_spend_usd": 5708000,
+    "projected_roi_multiple": 19.7,
+    "key_assumptions": [
+      "Increase event investment ~27% over the 12-month baseline",
+      "Front-load LATAM: add 3 Brazil and 2 Mexico/CALA events",
+      "Hire 1 additional field marketer to cover event load",
+      "New-market friction trims ROI vs. Track B"
+    ],
+    "headline": "Front-load LATAM expansion: more events, more pipeline, higher execution risk.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "optimize_focus",
+    "scenario_label": "Optimize & Focus",
+    "horizon_months": 12,
+    "projected_events": 13,
+    "projected_leads": 932,
+    "projected_pipeline_value_usd": 27750000,
+    "projected_closed_won_usd": 5828000,
+    "estimated_total_event_spend_usd": 1405000,
+    "projected_roi_multiple": 19.8,
+    "key_assumptions": [
+      "Hold budget flat and maintain full investment in DICE, GDC, MAU and Gamescom LATAM",
+      "Cut PAX West and reduce Argentina Game Show to minimal presence",
+      "Add 2 LATAM intimate roundtables at ~$35K each",
+      "Shift 20% of booth budgets to off-site activations across all events"
+    ],
+    "headline": "Same budget, smarter allocation: concentrate on proven performers and cut the tail.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "optimize_focus",
+    "scenario_label": "Optimize & Focus",
+    "horizon_months": 24,
+    "projected_events": 29,
+    "projected_leads": 2050,
+    "projected_pipeline_value_usd": 61050000,
+    "projected_closed_won_usd": 12821000,
+    "estimated_total_event_spend_usd": 2809000,
+    "projected_roi_multiple": 21.7,
+    "key_assumptions": [
+      "Hold budget flat and maintain full investment in DICE, GDC, MAU and Gamescom LATAM",
+      "Cut PAX West and reduce Argentina Game Show to minimal presence",
+      "Add 2 LATAM intimate roundtables at ~$35K each",
+      "Shift 20% of booth budgets to off-site activations across all events"
+    ],
+    "headline": "Same budget, smarter allocation: concentrate on proven performers and cut the tail.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "optimize_focus",
+    "scenario_label": "Optimize & Focus",
+    "horizon_months": 36,
+    "projected_events": 47,
+    "projected_leads": 3261,
+    "projected_pipeline_value_usd": 97125000,
+    "projected_closed_won_usd": 20396000,
+    "estimated_total_event_spend_usd": 4214000,
+    "projected_roi_multiple": 23,
+    "key_assumptions": [
+      "Hold budget flat and maintain full investment in DICE, GDC, MAU and Gamescom LATAM",
+      "Cut PAX West and reduce Argentina Game Show to minimal presence",
+      "Add 2 LATAM intimate roundtables at ~$35K each",
+      "Shift 20% of booth budgets to off-site activations across all events"
+    ],
+    "headline": "Same budget, smarter allocation: concentrate on proven performers and cut the tail.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "consolidate",
+    "scenario_label": "Consolidate",
+    "horizon_months": 12,
+    "projected_events": 9,
+    "projected_leads": 745,
+    "projected_pipeline_value_usd": 25301000,
+    "projected_closed_won_usd": 5566000,
+    "estimated_total_event_spend_usd": 1222000,
+    "projected_roi_multiple": 20.7,
+    "key_assumptions": [
+      "Reduce event investment ~13% versus baseline",
+      "Keep only the highest-conviction events (DICE, MAU, GDC clubhouse, PGC, Gamescom LATAM)",
+      "Eliminate all consumer-format events",
+      "Lower lead volume offset by deeper per-event engagement"
+    ],
+    "headline": "Fewer, deeper events: highest ROI multiple, lowest lead volume.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "consolidate",
+    "scenario_label": "Consolidate",
+    "horizon_months": 24,
+    "projected_events": 19,
+    "projected_leads": 1565,
+    "projected_pipeline_value_usd": 53133000,
+    "projected_closed_won_usd": 11689000,
+    "estimated_total_event_spend_usd": 2383000,
+    "projected_roi_multiple": 22.3,
+    "key_assumptions": [
+      "Reduce event investment ~13% versus baseline",
+      "Keep only the highest-conviction events (DICE, MAU, GDC clubhouse, PGC, Gamescom LATAM)",
+      "Eliminate all consumer-format events",
+      "Lower lead volume offset by deeper per-event engagement"
+    ],
+    "headline": "Fewer, deeper events: highest ROI multiple, lowest lead volume.",
+    "annual_pipeline_by_year": null
+  },
+  {
+    "scenario": "consolidate",
+    "scenario_label": "Consolidate",
+    "horizon_months": 36,
+    "projected_events": 30,
+    "projected_leads": 2534,
+    "projected_pipeline_value_usd": 86025000,
+    "projected_closed_won_usd": 18926000,
+    "estimated_total_event_spend_usd": 3544000,
+    "projected_roi_multiple": 24.3,
+    "key_assumptions": [
+      "Reduce event investment ~13% versus baseline",
+      "Keep only the highest-conviction events (DICE, MAU, GDC clubhouse, PGC, Gamescom LATAM)",
+      "Eliminate all consumer-format events",
+      "Lower lead volume offset by deeper per-event engagement"
+    ],
+    "headline": "Fewer, deeper events: highest ROI multiple, lowest lead volume.",
+    "annual_pipeline_by_year": null
+  }
+]
