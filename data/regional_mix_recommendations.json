@@ -11,7 +11,7 @@
       "hybrid": 0.17
     },
     "strategic_rationale": "Roundtable and invitation-only formats prove out. Expand to two and let the GDC Clubhouse model replace the booth as primary activation. Cut consumer shows.",
-    "headline_insight": "PAX East generated $4.32 per dollar spent vs. DICE Summit at $37.33. The 8.6x gap is explained by event format, not region.",
+    "headline_insight": "PAX East generated $5.6 of pipeline per dollar spent vs. DICE Summit at $37.3. The 6.7x gap is explained by event format, not region.",
     "optimize_focus_12mo": {
       "event_count": 6,
       "pct_of_portfolio": 0.46,
@@ -124,7 +124,7 @@
       "hybrid": 0.5
     },
     "strategic_rationale": "Small, high-conversion hybrid and roundtable formats outperform. Add a Montreal publisher roundtable targeting the Ubisoft/EA/Gameloft ecosystem.",
-    "headline_insight": "PGC Toronto converts at 16.7%, the highest in the portfolio, at $72.5K total cost. Every additional Canadian roundtable starts from this baseline.",
+    "headline_insight": "PGC Toronto converts at 17%, the highest in the portfolio, at $46K total cost. Every additional Canadian roundtable starts from this baseline.",
     "optimize_focus_12mo": {
       "event_count": 2,
       "pct_of_portfolio": 0.15,
@@ -349,8 +349,8 @@
       "consumer": 1,
       "hybrid": 0
     },
-    "strategic_rationale": "Consumer shows produce volume without B2B pipeline. Replace with a mobile-focused Mexico City roundtable and keep Argentina to minimal presence.",
-    "headline_insight": "Mexico has a very large gamer base but Xsolla has near-zero B2B pipeline there today. A ~$48K mobile-focused roundtable is the cheapest market entry in the portfolio.",
+    "strategic_rationale": "Consumer shows produce volume without B2B pipeline. Replace with a mobile-focused DevGAMM Monterrey roundtable and keep Argentina to minimal presence.",
+    "headline_insight": "Mexico has a very large gamer base but Xsolla has near-zero B2B pipeline there today. A ~$48K DevGAMM Monterrey roundtable is the cheapest market entry in the portfolio.",
     "optimize_focus_12mo": {
       "event_count": 2,
       "pct_of_portfolio": 0.15,

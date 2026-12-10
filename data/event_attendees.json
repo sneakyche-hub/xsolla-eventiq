@@ -400,6 +400,356 @@
     "industry_focus": "infrastructure"
   },
   {
+    "attendee_id": "big_festival_2026_att006",
+    "event_id": "big_festival_2026",
+    "full_name": "Marco Lopez",
+    "email": "marco.lopez@pixeldigital.com",
+    "company": "PixelDigital",
+    "title": "VP Business Development",
+    "region": "LATAM-Brazil",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "big_festival_2026_att002",
+    "event_id": "big_festival_2026",
+    "full_name": "Lucia Gonzalez",
+    "email": "lucia.gonzalez@juniperstudios.com",
+    "company": "JuniperStudios",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att015",
+    "event_id": "big_festival_2026",
+    "full_name": "Gabriel Santos",
+    "email": "gabriel.santos@vertexplay.com",
+    "company": "VertexPlay",
+    "title": "Director of Partnerships",
+    "region": "LATAM-Brazil",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "big_festival_2026_att003",
+    "event_id": "big_festival_2026",
+    "full_name": "Owen Roy",
+    "email": "owen.roy@sableentertainment.com",
+    "company": "SableEntertainment",
+    "title": "VP Business Development",
+    "region": "LATAM-Brazil",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "big_festival_2026_att012",
+    "event_id": "big_festival_2026",
+    "full_name": "Ethan Duarte",
+    "email": "ethan.duarte@pixeldigital.com",
+    "company": "PixelDigital",
+    "title": "VP Business Development",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "big_festival_2026_att004",
+    "event_id": "big_festival_2026",
+    "full_name": "Priya Foster",
+    "email": "priya.foster@sableentertainment.com",
+    "company": "SableEntertainment",
+    "title": "VP Business Development",
+    "region": "LATAM-Brazil",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "big_festival_2026_att023",
+    "event_id": "big_festival_2026",
+    "full_name": "Leila Hayes",
+    "email": "leila.hayes@kineticlabs.com",
+    "company": "KineticLabs",
+    "title": "VP Business Development",
+    "region": "LATAM-Brazil",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "big_festival_2026_att010",
+    "event_id": "big_festival_2026",
+    "full_name": "Dylan Lopez",
+    "email": "dylan.lopez@emberdigital.com",
+    "company": "EmberDigital",
+    "title": "Head of Acquisitions",
+    "region": "LATAM-Brazil",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "big_festival_2026_att016",
+    "event_id": "big_festival_2026",
+    "full_name": "Pedro Navarro",
+    "email": "pedro.navarro@emberdigital.com",
+    "company": "EmberDigital",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att008",
+    "event_id": "big_festival_2026",
+    "full_name": "Hannah Cohen",
+    "email": "hannah.cohen@atlasentertainment.com",
+    "company": "AtlasEntertainment",
+    "title": "Publishing Manager",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "big_festival_2026_att027",
+    "event_id": "big_festival_2026",
+    "full_name": "Owen Foster",
+    "email": "owen.foster@novainteractive.com",
+    "company": "NovaInteractive",
+    "title": "Business Development Director",
+    "region": "LATAM-Brazil",
+    "industry_focus": "agency"
+  },
+  {
+    "attendee_id": "big_festival_2026_att029",
+    "event_id": "big_festival_2026",
+    "full_name": "Zoe Navarro",
+    "email": "zoe.navarro@vertexplay.com",
+    "company": "VertexPlay",
+    "title": "Head of User Acquisition",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "big_festival_2026_att007",
+    "event_id": "big_festival_2026",
+    "full_name": "Jordan Torres",
+    "email": "jordan.torres@echostudios.com",
+    "company": "EchoStudios",
+    "title": "Game Producer",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att018",
+    "event_id": "big_festival_2026",
+    "full_name": "Taylor Kim",
+    "email": "taylor.kim@novadigital.com",
+    "company": "NovaDigital",
+    "title": "Director of Partnerships",
+    "region": "LATAM-Brazil",
+    "industry_focus": "publisher"
+  },
+  {
+    "attendee_id": "big_festival_2026_att035",
+    "event_id": "big_festival_2026",
+    "full_name": "Zoe Patel",
+    "email": "zoe.patel@novadigital.com",
+    "company": "NovaDigital",
+    "title": "Payments Product Lead",
+    "region": "LATAM-Brazil",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "big_festival_2026_att028",
+    "event_id": "big_festival_2026",
+    "full_name": "Diego Walsh",
+    "email": "diego.walsh@vertexdigital.com",
+    "company": "VertexDigital",
+    "title": "Head of User Acquisition",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "big_festival_2026_att020",
+    "event_id": "big_festival_2026",
+    "full_name": "Fernanda Sullivan",
+    "email": "fernanda.sullivan@harborforge.com",
+    "company": "HarborForge",
+    "title": "Studio Head",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att005",
+    "event_id": "big_festival_2026",
+    "full_name": "Grace Walsh",
+    "email": "grace.walsh@quantuminteractive.com",
+    "company": "QuantumInteractive",
+    "title": "Game Producer",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att024",
+    "event_id": "big_festival_2026",
+    "full_name": "Camila Hayes",
+    "email": "camila.hayes@kineticstudios.com",
+    "company": "KineticStudios",
+    "title": "Director of Partnerships",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "big_festival_2026_att025",
+    "event_id": "big_festival_2026",
+    "full_name": "Tariq Kim",
+    "email": "tariq.kim@riftinteractive.com",
+    "company": "RiftInteractive",
+    "title": "Head of Live Ops",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "big_festival_2026_att001",
+    "event_id": "big_festival_2026",
+    "full_name": "Ana Rodriguez",
+    "email": "ana@quantumlabs.io",
+    "company": "QuantumLabs Inc.",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att032",
+    "event_id": "big_festival_2026",
+    "full_name": "Diego Kim",
+    "email": "diego.kim@cobaltlabs.com",
+    "company": "CobaltLabs",
+    "title": "Payments Product Lead",
+    "region": "LATAM-Brazil",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "big_festival_2026_att033",
+    "event_id": "big_festival_2026",
+    "full_name": "Marc Brooks",
+    "email": "marc.brooks@quantumcollective.com",
+    "company": "QuantumCollective",
+    "title": "Publishing Manager",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "big_festival_2026_att026",
+    "event_id": "big_festival_2026",
+    "full_name": "Avery Ibrahim",
+    "email": "avery.ibrahim@orbitinteractive.com",
+    "company": "OrbitInteractive",
+    "title": "Publishing Manager",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "big_festival_2026_att021",
+    "event_id": "big_festival_2026",
+    "full_name": "Marco Foster",
+    "email": "marco.foster@pixelgames.com",
+    "company": "PixelGames",
+    "title": "Head of User Acquisition",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "big_festival_2026_att014",
+    "event_id": "big_festival_2026",
+    "full_name": "Noah Carter",
+    "email": "noah.carter@riftlabs.com",
+    "company": "RiftLabs",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att022",
+    "event_id": "big_festival_2026",
+    "full_name": "Andres Medina",
+    "email": "andres.medina@juniperstudios.com",
+    "company": "JuniperStudios",
+    "title": "Studio Head",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att011",
+    "event_id": "big_festival_2026",
+    "full_name": "Jules Oliveira",
+    "email": "jules.oliveira@emberdigital.com",
+    "company": "EmberDigital",
+    "title": "Mobile Growth Lead",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "big_festival_2026_att017",
+    "event_id": "big_festival_2026",
+    "full_name": "Riley Roy",
+    "email": "riley.roy@kineticforge.com",
+    "company": "KineticForge",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att009",
+    "event_id": "big_festival_2026",
+    "full_name": "Claire Bouchard",
+    "email": "claire.bouchard@harborgames.com",
+    "company": "HarborGames",
+    "title": "CTO",
+    "region": "LATAM-Brazil",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "big_festival_2026_att019",
+    "event_id": "big_festival_2026",
+    "full_name": "Joao Oliveira",
+    "email": "joao.oliveira@kineticcollective.com",
+    "company": "KineticCollective",
+    "title": "VP Business Development",
+    "region": "LATAM-Brazil",
+    "industry_focus": "mobile"
+  },
+  {
+    "attendee_id": "big_festival_2026_att031",
+    "event_id": "big_festival_2026",
+    "full_name": "Paula Cohen",
+    "email": "paula.cohen@vertexplay.com",
+    "company": "VertexPlay",
+    "title": "Game Producer",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
+    "attendee_id": "big_festival_2026_att013",
+    "event_id": "big_festival_2026",
+    "full_name": "Taylor Martinez",
+    "email": "taylor.martinez@orbitlabs.com",
+    "company": "OrbitLabs",
+    "title": "Head of Platform",
+    "region": "LATAM-Brazil",
+    "industry_focus": "infrastructure"
+  },
+  {
+    "attendee_id": "big_festival_2026_att030",
+    "event_id": "big_festival_2026",
+    "full_name": "Leila Santos",
+    "email": "leila.santos@embergames.com",
+    "company": "EmberGames",
+    "title": "VP Business Development",
+    "region": "LATAM-Brazil",
+    "industry_focus": "aaa"
+  },
+  {
+    "attendee_id": "big_festival_2026_att034",
+    "event_id": "big_festival_2026",
+    "full_name": "Leila Bouchard",
+    "email": "leila.bouchard@quantumlabs.com",
+    "company": "QuantumLabs",
+    "title": "Creative Director & Co-Founder",
+    "region": "LATAM-Brazil",
+    "industry_focus": "indie"
+  },
+  {
     "attendee_id": "mau_2025_att027",
     "event_id": "mau_2025",
     "full_name": "Felix Foster",

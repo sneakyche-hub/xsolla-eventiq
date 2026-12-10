@@ -24,24 +24,24 @@ const REGIONS = { US: "US", Canada: "Canada", LATAM_Brazil: "LATAM Brazil", LATA
 // act: [type, name, cost, meetings, leads, programming]
 const E = (o) => o;
 const EVENT_SPECS = [
-  E({ id: "dice_2025", name: "DICE Summit 2025", short: "DICE", city: "Las Vegas", country: "US", sub: "US-West", region: "US", format: "intimate_roundtable", focus: "general", type: "industry_B2B", date: "2025-02-11", size: "mid", status: "completed", overhead: 2000, won: 7, pipeline: 3430000, eng: 9.1, spk: 4.8, growth: "stable", rec: "invest_more", conf: 0.91, invited: 48, attended: 41, prior: { cost: 84000, leads: 52, won: 5, pipeline: 2150000 },
-    acts: [["onsite", "Executive Sponsorship", 58000, 7, 24, "Fireside chat + private meeting suite"], ["offsite", "CEO Dinner", 32000, 5, 39, "Curated 14-seat executive dinner"]] }),
-  E({ id: "gdc_2025", name: "Game Developers Conference 2025", short: "GDC", city: "San Francisco", country: "US", sub: "US-West", region: "US", format: "large_conference", focus: "general", type: "industry_B2B", date: "2025-03-17", size: "large", status: "completed", overhead: 11000, won: 21, pipeline: 4250000, eng: 8.7, spk: 4.4, growth: "stable", rec: "hold", conf: 0.85, invited: 120, attended: 96, prior: { cost: 331000, leads: 178, won: 17, pipeline: 3600000 },
-    acts: [["onsite", "Moscone Booth", 214000, 14, 118, "Booth demos + 2 stage talks"], ["offsite", "Xsolla Clubhouse", 138000, 19, 82, "3-day clubhouse with partner programming"]] }),
-  E({ id: "mau_2025", name: "MAU Vegas 2025", short: "MAU Vegas", city: "Las Vegas", country: "US", sub: "US-West", region: "US", format: "large_conference", focus: "mobile", type: "industry_B2B", date: "2025-04-07", size: "large", status: "completed", overhead: 8000, won: 25, pipeline: 4900000, eng: 8.9, spk: 4.6, growth: "growing", rec: "invest_more", conf: 0.89, invited: 70, attended: 58, prior: { cost: 151000, leads: 109, won: 15, pipeline: 3100000 },
-    acts: [["onsite", "Booth + UA Panel", 118000, 12, 84, "Mobile UA panel + booth demos"], ["offsite", "Mobile Growth Happy Hour", 46000, 9, 56, "Evening mixer for UA and monetization leads"]] }),
+  E({ id: "dice_2025", name: "DICE Summit 2025", short: "DICE", city: "Las Vegas", country: "US", sub: "US-West", region: "US", format: "intimate_roundtable", focus: "pc_console", type: "industry_B2B", date: "2025-02-10", size: "mid", status: "completed", overhead: 0, budget: 92000, won: 4, pipeline: 3360000, eng: 9.1, spk: 4.8, growth: "stable", rec: "invest_more", conf: 0.91, invited: 48, attended: 41, prior: { cost: 84000, leads: 28, won: 3, pipeline: 1900000, meetings: 9 },
+    acts: [["onsite", "Executive Sponsorship", 58000, 7, 14, "Fireside chat + private meeting suite"], ["offsite", "CEO Dinner", 32000, 5, 18, "Curated 14-seat executive dinner"]] }),
+  E({ id: "gdc_2025", name: "Game Developers Conference 2025", short: "GDC", city: "San Francisco", country: "US", sub: "US-West", region: "US", format: "large_conference", focus: "general", type: "industry_B2B", date: "2025-03-16", size: "large", status: "completed", overhead: 11000, budget: 380000, won: 9, pipeline: 4233000, eng: 8.7, spk: 4.4, growth: "stable", rec: "hold", conf: 0.85, invited: 120, attended: 96, prior: { cost: 331000, leads: 80, won: 7, pipeline: 3600000, meetings: 26 },
+    acts: [["onsite", "Moscone Booth", 214000, 14, 48, "Booth demos + 2 stage talks"], ["offsite", "Xsolla Clubhouse", 138000, 19, 38, "3-day clubhouse with partner programming"]] }),
+  E({ id: "mau_2025", name: "MAU Vegas 2025", short: "MAU Vegas", city: "Las Vegas", country: "US", sub: "US-West", region: "US", format: "large_conference", focus: "mobile", type: "industry_B2B", date: "2025-04-14", size: "large", status: "completed", overhead: 0, budget: 165000, won: 3, pipeline: 3939000, eng: 8.86, spk: 4.64, growth: "growing", rec: "invest_more", conf: 0.89, invited: 60, attended: 57, newContacts: 18, prior: { cost: 134000, leads: 41, won: 2, pipeline: 380000, meetings: 17 },
+    acts: [["onsite", "Show Floor Booth", 92000, 12, 29, "Booth demos plus mobile UA content", [20, 12, 7, 4]], ["offsite", "Top Golf Client Night", 48000, 5, 15, "Client entertainment evening", [8, 5, 3, 1]], ["offsite", "UA Executive Breakfast", 18400, 5, 13, "Executive breakfast for UA leaders", [7, 5, 2, 3]]] }),
+  E({ id: "pax_east_2025", name: "PAX East 2025", short: "PAX East", city: "Boston", country: "US", sub: "US-East", region: "US", format: "consumer", focus: "pc_console", type: "consumer", date: "2025-05-07", size: "large", status: "completed", overhead: 22000, budget: 150000, won: 5, pipeline: 787000, eng: 6.2, spk: 3.6, growth: "declining", rec: "pull_back", conf: 0.8, invited: 30, attended: 17, prior: { cost: 135000, leads: 38, won: 3, pipeline: 540000, meetings: 3 },
+    acts: [["onsite", "Consumer Showfloor Booth", 118000, 3, 42, "Consumer-facing booth, B2B signal is thin"]] }),
+  E({ id: "pgc_toronto_2025", name: "Pocket Gamer Connects Toronto 2025", short: "PGC Toronto", city: "Toronto", country: "Canada", sub: "Canada", region: "Canada", format: "hybrid", focus: "mobile", type: "industry_B2B", date: "2025-05-19", size: "mid", status: "completed", overhead: 2000, budget: 50000, won: 5, pipeline: 555000, eng: 8.4, spk: 4.6, growth: "growing", rec: "invest_more", conf: 0.83, invited: 26, attended: 21, prior: { cost: 40000, leads: 21, won: 2, pipeline: 380000, meetings: 8 },
+    acts: [["onsite", "Speaking Slot + Table", 20000, 6, 18, "Monetization talk + meeting table"], ["offsite", "Publisher Roundtable", 24000, 9, 11, "Publisher roundtable, Ubisoft/EA/Gameloft ecosystem"]] }),
   E({ id: "gamescom_latam_2025", name: "Gamescom LATAM 2025", short: "Gamescom LATAM '25", city: "Sao Paulo", country: "Brazil", sub: "LATAM-Brazil", region: "LATAM_Brazil", format: "large_conference", focus: "mobile", type: "industry_B2B", date: "2025-04-30", size: "large", status: "completed", overhead: 9000, won: 12, pipeline: 2900000, eng: 8.8, spk: 4.5, growth: "growing", rec: "invest_more", conf: 0.84, invited: 40, attended: 29, prior: { cost: 102000, leads: 55, won: 7, pipeline: 1600000 },
     acts: [["onsite", "Booth + Monetization Workshop", 74000, 8, 52, "Booth plus mobile monetization workshop"], ["offsite", "Brazil Mobile Roundtable", 32000, 11, 24, "Closed-door roundtable with 12 studios"]] }),
-  E({ id: "pax_east_2025", name: "PAX East 2025", short: "PAX East", city: "Boston", country: "US", sub: "US-East", region: "US", format: "consumer", focus: "general", type: "consumer", date: "2025-05-08", size: "large", status: "completed", overhead: 27000, won: 9, pipeline: 670000, eng: 6.2, spk: 3.6, growth: "declining", rec: "pull_back", conf: 0.8, invited: 30, attended: 17, prior: { cost: 149000, leads: 90, won: 8, pipeline: 610000 },
-    acts: [["onsite", "Consumer Showfloor Booth", 128000, 3, 82, "Consumer-facing booth, B2B signal is thin"]] }),
   E({ id: "gamesbeat_2025", name: "GamesBeat Summit 2025", short: "GamesBeat", city: "Los Angeles", country: "US", sub: "US-West", region: "US", format: "hybrid", focus: "general", type: "hybrid", date: "2025-05-21", size: "mid", status: "completed", overhead: 5000, won: 5, pipeline: 1500000, eng: 7.6, spk: 4.1, growth: "stable", rec: "hold", conf: 0.72, invited: 36, attended: 27, prior: null,
     acts: [["onsite", "Sponsored Panel + Lounge", 54000, 8, 31, "AI-in-game-dev panel and sponsor lounge"], ["offsite", "Founders Dinner", 26000, 6, 14, "Studio founders dinner"]] }),
   E({ id: "big_festival_2025", name: "BIG Festival 2025", short: "BIG '25", city: "Sao Paulo", country: "Brazil", sub: "LATAM-Brazil", region: "LATAM_Brazil", format: "hybrid", focus: "indie", type: "hybrid", date: "2025-07-16", size: "mid", status: "completed", overhead: 4000, won: 6, pipeline: 1100000, eng: 8.1, spk: 4.3, growth: "growing", rec: "hold", conf: 0.74, invited: 22, attended: 16, prior: null,
     acts: [["onsite", "Indie Pavilion Presence", 22000, 4, 28, "Pavilion table + indie funding talk"], ["offsite", "Indie Publisher Brunch", 17000, 6, 16, "Publisher-founder brunch"]] }),
   E({ id: "pax_west_2025", name: "PAX West 2025", short: "PAX West", city: "Seattle", country: "US", sub: "US-West", region: "US", format: "consumer", focus: "general", type: "consumer", date: "2025-08-29", size: "large", status: "completed", overhead: 22000, won: 4, pipeline: 480000, eng: 5.9, spk: 3.4, growth: "declining", rec: "pull_back", conf: 0.82, invited: 24, attended: 12, prior: null,
     acts: [["onsite", "Consumer Showfloor Booth", 118000, 2, 61, "Consumer-facing booth, B2B signal is thin"]] }),
-  E({ id: "pgc_toronto_2025", name: "Pocket Gamer Connects Toronto 2025", short: "PGC Toronto", city: "Toronto", country: "Canada", sub: "Canada", region: "Canada", format: "hybrid", focus: "mobile", type: "industry_B2B", date: "2025-09-24", size: "mid", status: "completed", overhead: 6500, won: 5, pipeline: 1900000, eng: 8.4, spk: 4.6, growth: "growing", rec: "invest_more", conf: 0.83, invited: 26, attended: 21, prior: { cost: 61000, leads: 22, won: 3, pipeline: 1150000 },
-    acts: [["onsite", "Speaking Slot + Table", 28000, 6, 18, "Monetization talk + meeting table"], ["offsite", "Publisher Roundtable", 38000, 9, 12, "Publisher roundtable, Ubisoft/EA/Gameloft ecosystem"]] }),
   E({ id: "mexico_gs_2025", name: "Mexico Game Show 2025", short: "Mexico GS", city: "Mexico City", country: "Mexico", sub: "LATAM-Mexico", region: "LATAM_Mexico_CALA", format: "consumer", focus: "general", type: "consumer", date: "2025-10-17", size: "mid", status: "completed", overhead: 8000, won: 2, pipeline: 280000, eng: 5.4, spk: 3.3, growth: "growing", rec: "pull_back", conf: 0.7, invited: 14, attended: 7, prior: null,
     acts: [["onsite", "Consumer Showfloor Booth", 52000, 3, 40, "Consumer-facing booth"]] }),
   E({ id: "argentina_gs_2025", name: "Argentina Game Show 2025", short: "Argentina GS", city: "Buenos Aires", country: "Argentina", sub: "LATAM-Argentina", region: "LATAM_Mexico_CALA", format: "consumer", focus: "general", type: "consumer", date: "2025-10-04", size: "mid", status: "completed", overhead: 5000, won: 1, pipeline: 170000, eng: 5.1, spk: 3.2, growth: "stable", rec: "pull_back", conf: 0.76, invited: 12, attended: 5, prior: null,
@@ -49,18 +49,22 @@ const EVENT_SPECS = [
   E({ id: "migs_2025", name: "Montreal International Game Summit 2025", short: "MIGS", city: "Montreal", country: "Canada", sub: "Canada", region: "Canada", format: "large_conference", focus: "pc_console", type: "industry_B2B", date: "2025-11-18", size: "mid", status: "completed", overhead: 5000, won: 2, pipeline: 620000, eng: 7.2, spk: 3.9, growth: "stable", rec: "hold", conf: 0.71, invited: 20, attended: 13, prior: null,
     acts: [["onsite", "Booth", 41000, 4, 22, "Booth + hallway meetings"], ["offsite", "Studio Mixer", 18000, 3, 11, "Local studio mixer"]] }),
   // ---- upcoming (2026). acts carry planned cost; spent = spend to date
-  E({ id: "gamescom_latam_2026", name: "Gamescom LATAM 2026", short: "Gamescom LATAM '26", city: "Sao Paulo", country: "Brazil", sub: "LATAM-Brazil", region: "LATAM_Brazil", format: "large_conference", focus: "mobile", type: "industry_B2B", date: "2026-04-30", size: "large", status: "upcoming", overhead: 9000, spent: 42000, rec: "invest_more", conf: 0.88, growth: "growing", forecastFactor: 1.18, forecastCostFactor: 1.22, prior: "gamescom_latam_2025",
+  E({ id: "gamescom_latam_2026", name: "Gamescom LATAM 2026", short: "Gamescom LATAM '26", city: "Sao Paulo", country: "Brazil", sub: "LATAM-Brazil", region: "LATAM_Brazil", format: "large_conference", focus: "mobile", type: "industry_B2B", date: "2026-06-24", size: "large", status: "upcoming", overhead: 9000, spent: 42000, rec: "invest_more", conf: 0.88, growth: "growing", forecastFactor: 1.18, forecastCostFactor: 1.22, prior: "gamescom_latam_2025",
     acts: [["onsite", "Booth + Monetization Workshop", 78000, 0, 0, "Booth plus 'Hybrid Monetization Playbooks' workshop"], ["offsite", "Brazil Mobile Roundtable", 36000, 0, 0, "Closed-door roundtable, 12 studios, mobile monetization"], ["offsite", "Payments Infrastructure Breakfast", 18000, 0, 0, "Pix-to-global-commerce breakfast briefing"]] }),
-  E({ id: "mau_2026", name: "MAU Vegas 2026", short: "MAU Vegas '26", city: "Las Vegas", country: "US", sub: "US-West", region: "US", format: "large_conference", focus: "mobile", type: "industry_B2B", date: "2026-06-08", size: "large", status: "upcoming", overhead: 8000, spent: 60000, rec: "invest_more", conf: 0.86, growth: "growing", forecastFactor: 1.12, forecastCostFactor: 1.1, prior: "mau_2025",
-    acts: [["onsite", "Booth + UA Panel", 124000, 0, 0, "Mobile UA panel + booth demos"], ["offsite", "Mobile Growth Happy Hour", 48000, 0, 0, "Evening mixer"]] }),
+  E({ id: "big_festival_2026", name: "BIG Festival 2026", short: "BIG '26", city: "Rio de Janeiro", country: "Brazil", sub: "LATAM-Brazil", region: "LATAM_Brazil", format: "hybrid", focus: "indie", type: "hybrid", date: "2026-06-23", size: "mid", status: "upcoming", overhead: 4000, spent: 8000, rec: "hold", conf: 0.76, growth: "growing", forecastFactor: 1.15, forecastCostFactor: 1.07, prior: "big_festival_2025",
+    acts: [["onsite", "Indie Pavilion Presence", 24000, 0, 0, "Pavilion + 'Publisher Deal Math' workshop"], ["offsite", "Indie Publisher Brunch", 18000, 0, 0, "Publisher-founder brunch"]] }),
   E({ id: "wig_panel_2026", name: "Women in Games x Xsolla Industry Panel 2026", short: "WIG Panel", city: "Los Angeles", country: "US", sub: "US-West", region: "US", format: "hybrid", focus: "general", type: "hybrid", date: "2026-06-17", size: "small", status: "upcoming", overhead: 2000, spent: 3000, rec: "hold", conf: 0.5, growth: "stable", forecastFactor: 0, forecastCostFactor: 1, prior: null, newFormat: true,
     acts: [["onsite", "Association Panel Hosting", 12000, 0, 0, "Co-hosted panel with Women in Games, no sales pitch, mindshare play"]] }),
-  E({ id: "big_festival_2026", name: "BIG Festival 2026", short: "BIG '26", city: "Sao Paulo", country: "Brazil", sub: "LATAM-Brazil", region: "LATAM_Brazil", format: "hybrid", focus: "indie", type: "hybrid", date: "2026-07-15", size: "mid", status: "upcoming", overhead: 4000, spent: 8000, rec: "hold", conf: 0.76, growth: "growing", forecastFactor: 1.15, forecastCostFactor: 1.07, prior: "big_festival_2025",
-    acts: [["onsite", "Indie Pavilion Presence", 24000, 0, 0, "Pavilion + 'Publisher Deal Math' workshop"], ["offsite", "Indie Publisher Brunch", 18000, 0, 0, "Publisher-founder brunch"]] }),
-  E({ id: "pax_west_2026", name: "PAX West 2026", short: "PAX West '26", city: "Seattle", country: "US", sub: "US-West", region: "US", format: "consumer", focus: "general", type: "consumer", date: "2026-08-28", size: "large", status: "upcoming", overhead: 22000, spent: 15000, rec: "pull_back", conf: 0.84, growth: "declining", forecastFactor: 0.9, forecastCostFactor: 1.04, prior: "pax_west_2025",
+  E({ id: "pax_west_2026", name: "PAX West 2026", short: "PAX West '26", city: "Seattle", country: "US", sub: "US-West", region: "US", format: "consumer", focus: "general", type: "consumer", date: "2026-09-03", size: "large", status: "upcoming", overhead: 22000, spent: 15000, rec: "pull_back", conf: 0.84, growth: "declining", forecastFactor: 0.9, forecastCostFactor: 1.04, prior: "pax_west_2025",
     acts: [["onsite", "Consumer Showfloor Booth", 120000, 0, 0, "Consumer-facing booth (flagged for cut)"]] }),
-  E({ id: "pgc_toronto_2026", name: "Pocket Gamer Connects Toronto 2026", short: "PGC Toronto '26", city: "Toronto", country: "Canada", sub: "Canada", region: "Canada", format: "hybrid", focus: "mobile", type: "industry_B2B", date: "2026-09-23", size: "mid", status: "upcoming", overhead: 6500, spent: 10000, rec: "hold", conf: 0.8, growth: "growing", forecastFactor: 1.1, forecastCostFactor: 1.05, prior: "pgc_toronto_2025",
-    acts: [["onsite", "Speaking Slot + Table", 30000, 0, 0, "Monetization talk + table"], ["offsite", "Publisher Roundtable", 40000, 0, 0, "Montreal-style publisher roundtable, expanded invite list"]] }),
+  E({ id: "casual_connect_2026", name: "Casual Connect Americas 2026", short: "Casual Connect", city: "Austin", country: "US", sub: "US-South", region: "US", format: "large_conference", focus: "mobile", type: "industry_B2B", date: "2026-09-14", size: "mid", status: "upcoming", overhead: 6000, spent: 12000, rec: "hold", conf: 0.5, growth: "stable", forecastFactor: 0, forecastCostFactor: 1, prior: null,
+    acts: [["onsite", "Booth + Monetization Talk", 70000, 0, 0, "Booth plus casual-game monetization talk"], ["offsite", "Casual Games Mixer", 24000, 0, 0, "Evening mixer for casual and hybrid-casual studios"]] }),
+  E({ id: "devgamm_2026", name: "DevGAMM Monterrey 2026", short: "DevGAMM", city: "Monterrey", country: "Mexico", sub: "LATAM-Mexico", region: "LATAM_Mexico_CALA", format: "intimate_roundtable", focus: "mobile", type: "industry_B2B", date: "2026-10-06", size: "small", status: "upcoming", overhead: 8000, spent: 6000, rec: "invest_more", conf: 0.62, growth: "growing", forecastFactor: 0, forecastCostFactor: 1, prior: null,
+    acts: [["offsite", "Mobile Studio Roundtable", 40000, 0, 0, "Mobile-focused roundtable, lowest-cost Mexico market entry"]] }),
+  E({ id: "nordic_toronto_2026", name: "Nordic Game x Toronto 2026", short: "Nordic Game x Toronto", city: "Toronto", country: "Canada", sub: "Canada", region: "Canada", format: "hybrid", focus: "general", type: "hybrid", date: "2026-11-09", size: "mid", status: "upcoming", noData: true, overhead: 5000, spent: 0, rec: "hold", conf: 0.45, growth: "stable", forecastFactor: 0, forecastCostFactor: 1, prior: null,
+    acts: [["onsite", "Booth", 40000, 0, 0, "Booth and meeting table (planning stage)"], ["offsite", "Studio Dinner", 25000, 0, 0, "Small studio dinner (planning stage)"]] }),
+  E({ id: "argentina_gs_2026", name: "Argentina Game Show 2026", short: "Argentina GS '26", city: "Buenos Aires", country: "Argentina", sub: "LATAM-Argentina", region: "LATAM_Mexico_CALA", format: "consumer", focus: "general", type: "consumer", date: "2026-11-19", size: "mid", status: "upcoming", noData: true, overhead: 4000, spent: 0, rec: "pull_back", conf: 0.76, growth: "stable", forecastFactor: 0.9, forecastCostFactor: 0.6, prior: "argentina_gs_2025",
+    acts: [["onsite", "Minimal Presence", 20000, 0, 0, "Scaled-down presence (reduced from 2025 booth)"]] }),
 ];
 
 const ACT_COLORS = ["#00D4FF", "#F59E0B", "#A78BFA", "#34D399", "#F472B6"];
@@ -88,11 +92,11 @@ const events = EVENT_SPECS.map((s) => {
       roi_multiple: r1(s.pipeline / cost), cost_per_lead_usd: Math.round(cost / leads),
       cost_per_closed_won_usd: Math.round(cost / s.won),
       crm_contacts_invited: s.invited, crm_contacts_attended: s.attended,
-      avg_engagement_score: s.eng, avg_speaker_rating: s.spk,
-      prior_year: s.prior ? { year: 2024, cost_usd: s.prior.cost, leads: s.prior.leads, closed_won_count: s.prior.won, pipeline_value_usd: s.prior.pipeline, conversion_rate: r2(s.prior.won / s.prior.leads), roi_multiple: r1(s.prior.pipeline / s.prior.cost) } : null,
+      avg_engagement_score: Math.round(s.eng * 100) / 10, avg_speaker_rating: s.spk, budget_usd: s.budget || cost, new_contacts_captured: s.newContacts ?? null,
+      prior_year: s.prior ? { year: 2024, cost_usd: s.prior.cost, meetings_booked: s.prior.meetings ?? null, leads: s.prior.leads, closed_won_count: s.prior.won, pipeline_value_usd: s.prior.pipeline, conversion_rate: r2(s.prior.won / s.prior.leads), roi_multiple: r1(s.prior.pipeline / s.prior.cost) } : null,
     });
   } else {
-    o.spent_usd = s.spent; o.budget_usd = cost; o.forecast_remaining_usd = cost - s.spent;
+    o.spent_usd = s.spent; o.budget_usd = cost; o.no_data = !!s.noData; o.forecast_remaining_usd = cost - s.spent;
     o.prior_event_id = s.prior;
   }
   return { ...o, _spec: s };
@@ -114,12 +118,14 @@ events.forEach((e) => {
 
 // Smart Prep readiness (what data still needs to be supplied)
 const READINESS = {
-  gamescom_latam_2026: [["Attendee list from organizer", "have", "Received Apr 3 (40 attendees)"], ["CRM export (LATAM region)", "have", "Synced from CRM Apr 10"], ["Speaker confirmations", "partial", "1 of 3 sessions confirmed"], ["Roundtable guest list (12 studios)", "partial", "7 of 12 invited"], ["Booth + hospitality contracts", "have", "Signed"]],
-  mau_2026: [["Attendee list from organizer", "missing", "Needed from MAU organizer. Typically released ~3 weeks out"], ["CRM export (US mobile)", "have", "Synced from CRM Apr 10"], ["Speaker confirmations", "missing", "UA panel moderator not confirmed"], ["Happy hour venue + guest list", "missing", "Venue shortlist only"], ["Booth contract", "have", "Signed"]],
+  gamescom_latam_2026: [["Attendee list from organizer", "have", "Received (40 attendees)"], ["CRM export (LATAM region)", "have", "Synced from CRM"], ["Speaker confirmations", "partial", "1 of 3 sessions confirmed"], ["Roundtable guest list (12 studios)", "partial", "7 of 12 invited"], ["Booth + hospitality contracts", "have", "Signed"]],
+  big_festival_2026: [["Attendee list from organizer", "have", "Received (35 attendees)"], ["CRM export (LATAM indie)", "have", "Synced from CRM"], ["Workshop speaker", "partial", "Speaker archetype defined, no name"], ["Brunch guest list", "missing", "Needs publisher invite list"], ["Pavilion booking", "have", "Confirmed"]],
+  pax_west_2026: [["Go / no-go decision", "missing", "Pending Director review. Strategy Engine recommends Pull Back"], ["Booth contract", "partial", "Deposit paid, cancellation terms to check"], ["Attendee list", "missing", "Consumer show, no B2B list"]],
+  casual_connect_2026: [["Attendee list from organizer", "missing", "Needed from organizer, typically released ~3 weeks out"], ["CRM export (US-South)", "have", "Synced from CRM"], ["Speaker confirmations", "missing", "Monetization talk speaker not confirmed"], ["Mixer venue + guest list", "missing", "Venue shortlist only"]],
+  devgamm_2026: [["Attendee list from organizer", "missing", "Needed from DevGAMM organizer"], ["CRM export (Mexico)", "partial", "Few existing contacts. Net-new market"], ["Roundtable guest list", "missing", "Target 10 mobile studios"], ["Venue + hospitality", "missing", "Pending date lock"]],
+  nordic_toronto_2026: [["Attendee list from organizer", "missing", "Needed from organizer"], ["Event scope + activations", "missing", "Not yet planned"], ["Budget approval", "missing", "Awaiting Director sign-off"]],
+  argentina_gs_2026: [["Go / reduce decision", "missing", "Strategy Engine recommends minimal presence"], ["Attendee list from organizer", "missing", "Needed from organizer"], ["Booth contract", "missing", "Not yet signed"]],
   wig_panel_2026: [["Association agreement (Women in Games)", "partial", "Draft under legal review"], ["Panelist roster", "missing", "Need 3 panelists, 1 Xsolla"], ["Attendee list", "missing", "Association registration export needed"], ["Venue + AV", "missing", "Pending date lock"], ["Success criteria (mindshare KPIs)", "missing", "Agree non-pipeline KPIs with Director of Events"]],
-  big_festival_2026: [["Attendee list from organizer", "missing", "Needed from BIG Festival organizer"], ["CRM export (LATAM indie)", "have", "Synced from CRM Apr 10"], ["Workshop speaker", "partial", "Speaker archetype defined, no name"], ["Brunch guest list", "missing", "Needs publisher invite list"], ["Pavilion booking", "have", "Confirmed"]],
-  pax_west_2026: [["Go / no-go decision", "missing", "Pending Director review. Strategy Engine recommends Pull Back"], ["Booth contract", "partial", "Deposit paid ($15K), cancellation terms to check"], ["Attendee list", "missing", "Consumer show, no B2B list"]],
-  pgc_toronto_2026: [["Attendee list from organizer", "missing", "Needed from organizer"], ["CRM export (Canada)", "have", "Synced from CRM Apr 10"], ["Roundtable guest list (expanded)", "partial", "10 of 16 invited"], ["Speaking slot confirmation", "have", "Confirmed"]],
 };
 events.forEach((e) => {
   if (e.status === "upcoming") e.readiness = (READINESS[e.event_id] || []).map(([item, status, note]) => ({ item, status, note }));
@@ -217,10 +223,11 @@ const brPool = crm.filter((c) => ["LATAM-Brazil", "LATAM-Mexico"].includes(c.reg
 const gl = buildAttendees("gamescom_latam_2026", 40, 15, brPool, 2);
 const mauPool = crm.filter((c) => c.region_group === "US");
 const mau = buildAttendees("mau_2025", 60, Math.min(35, mauPool.length), mauPool, 2);
-const crmMatches = [matchEvent("gamescom_latam_2026", gl, ["LATAM-Brazil", "LATAM-Mexico", "LATAM-Argentina", "LATAM-Other"]), matchEvent("mau_2025", mau, ["US-West", "US-East", "US-South"])];
-crmMatches.forEach((m) => { m.outreach_gaps = m.outreach_gaps.slice(0, 60); });
+const big = buildAttendees("big_festival_2026", 35, 12, crm.filter((c) => c.region === "LATAM-Brazil"), 1);
+const crmMatches = [matchEvent("gamescom_latam_2026", gl, ["LATAM-Brazil", "LATAM-Mexico", "LATAM-Argentina", "LATAM-Other"]), matchEvent("big_festival_2026", big, ["LATAM-Brazil"]), matchEvent("mau_2025", mau, ["US-West", "US-East", "US-South"])];
+crmMatches.forEach((m) => { m.outreach_gaps = m.outreach_gaps.slice(0, m.event_id === "big_festival_2026" ? 25 : 60); });
 const stripPriv = (a) => { const { _crm, _method, ...rest } = a; return rest; };
-write("event_attendees.json", [...gl, ...mau].map(stripPriv));
+write("event_attendees.json", [...gl, ...big, ...mau].map(stripPriv));
 write("event_crm_matches.json", crmMatches);
 write("crm_contacts.json", crm);
 
@@ -236,13 +243,21 @@ events.filter((e) => e.status === "completed").forEach((e) => {
   const pool = poolFor(e);
   const recs = [];
   e.activations.forEach((a) => {
-    const demos = Math.round(a.leads_captured * 0.15), intro = Math.round(a.leads_captured * 0.25);
     const mix = [];
-    for (let i = 0; i < a.meetings_booked; i++) mix.push("meeting_booked");
-    for (let i = 0; i < demos; i++) mix.push("demo_given");
-    for (let i = 0; i < intro; i++) mix.push("intro_only");
-    while (mix.length < a.leads_captured) mix.push("conversation");
-    mix.slice(0, a.leads_captured).forEach((t) => {
+    const ov = e._spec.acts[e.activations.indexOf(a)][6];
+    if (ov) {
+      for (let i = 0; i < ov[0]; i++) mix.push("conversation");
+      for (let i = 0; i < ov[1]; i++) mix.push("meeting_booked");
+      for (let i = 0; i < ov[2]; i++) mix.push("demo_given");
+      for (let i = 0; i < ov[3]; i++) mix.push("intro_only");
+    } else {
+      const demos = Math.round(a.leads_captured * 0.15), intro = Math.round(a.leads_captured * 0.25);
+      for (let i = 0; i < a.meetings_booked; i++) mix.push("meeting_booked");
+      for (let i = 0; i < demos; i++) mix.push("demo_given");
+      for (let i = 0; i < intro; i++) mix.push("intro_only");
+      while (mix.length < a.leads_captured) mix.push("conversation");
+    }
+    mix.slice(0, ov ? mix.length : a.leads_captured).forEach((t) => {
       const known = rnd() < 0.38 && pool.length;
       let who;
       if (known) { const c = pick(pool); who = { contact_id: c.contact_id, contact_name: c.full_name, company: c.company, is_new_contact: false }; }
@@ -251,6 +266,13 @@ events.filter((e) => e.status === "completed").forEach((e) => {
       recs.push(rec); activity.push(rec);
     });
   });
+  if (e._spec.newContacts != null) {
+    const want = e._spec.newContacts; let n = recs.filter((r) => r.is_new_contact).length;
+    recs.forEach((r) => {
+      if (n < want && !r.is_new_contact) { const p = mkPerson(e.sub_region); Object.assign(r, { contact_id: null, contact_name: `${p.first} ${p.last}`, company: p.company, is_new_contact: true }); n++; }
+      else if (n > want && r.is_new_contact && pool.length) { const c = pick(pool); Object.assign(r, { contact_id: c.contact_id, contact_name: c.full_name, company: c.company, is_new_contact: false }); n--; }
+    });
+  }
   // pipeline lifecycle records
   const W = e.closed_won_count;
   const counts = { closed_won: W, closed_lost: Math.ceil(W * 0.8), negotiation: Math.ceil(W * 0.6), proposal: Math.ceil(W * 0.9) + 1, meeting_scheduled: Math.ceil(W * 0.7), awareness: Math.ceil(W * 0.5) };
@@ -296,8 +318,8 @@ const cp = (t, r) => contentPerf.find((x) => x.topic_category === t && x.region 
 const SESSION_PLAN = {
   gamescom_latam_2026: [["Hybrid Monetization Playbooks for LATAM Studios", "mobile_monetization", "workshop", ["Head of Monetization at a Brazilian mobile studio", "Xsolla Web Shop product lead"]], ["Closing the LATAM Payments Gap: From Pix to Global Commerce", "technical_infrastructure", "keynote", ["Payments infrastructure CTO", "Brazil fintech partner"]], ["From Self-Fund to Publisher: The Brazilian Indie Deal Playbook", "indie_publishing", "panel", ["Indie studio founder", "Regional publishing manager"]]],
   big_festival_2026: [["Publisher Deal Math: What Brazilian Indies Need to Know in 2026", "indie_publishing", "workshop", ["Publishing manager", "Indie studio founder"]], ["Indie Monetization: Beyond Premium Pricing", "mobile_monetization", "panel", ["Head of Monetization", "Indie founder with F2P pivot"]]],
-  mau_2026: [["UA After IDFA: What Still Works in 2026", "ua_growth", "panel", ["Head of User Acquisition", "Mobile growth agency lead"]], ["Direct-to-Consumer Web Shops for Mobile Games", "mobile_monetization", "keynote", ["Mobile studio VP BD", "Xsolla D2C product lead"]], ["Payments and Compliance at Scale", "technical_infrastructure", "roundtable", ["Platform CTO", "Payments product lead"]]],
-  pgc_toronto_2026: [["Canadian Studios Going Global: Monetization at Scale", "mobile_monetization", "panel", ["Studio head, Toronto", "Publishing manager"]], ["Live Ops and Web Offers for Mid-Core Mobile", "ua_growth", "roundtable", ["Head of Live Ops", "Growth lead"]], ["Publisher Roundtable: Funding Mobile in 2026", "indie_publishing", "roundtable", ["Publisher partner", "Indie studio founder"]]],
+  casual_connect_2026: [["Hybrid-Casual Monetization: Ads, IAP and Web Offers", "mobile_monetization", "panel", ["Head of Monetization", "Casual studio founder"]], ["Payments and Compliance for Casual Studios Going Global", "technical_infrastructure", "workshop", ["Platform CTO", "Payments product lead"]]],
+  devgamm_2026: [["Mobile Monetization for Mexico's 68M Gamers", "mobile_monetization", "roundtable", ["Head of Monetization", "Mexican mobile studio founder"]], ["Local Payments in Mexico: OXXO, SPEI and Cards", "technical_infrastructure", "roundtable", ["Payments product lead", "Studio CTO"]]],
   wig_panel_2026: [["Building Sustainable Studios: Leadership and Funding", "general_networking", "panel", ["Women in Games board member", "Studio head", "Xsolla leader"]]],
   pax_west_2026: [["Consumer Showfloor Presence (under review)", "general_networking", "panel", ["Xsolla community lead"]]],
 };
@@ -315,7 +337,7 @@ Object.entries(SESSION_PLAN).forEach(([eid, sess]) => {
 const DELIVERED = {
   dice_2025: [["Executive Fireside: The Future of Game Payments", "keynote", "technical_infrastructure"], ["Invite-Only: Platform Fees and Direct-to-Consumer", "roundtable", "mobile_monetization"], ["CEO Dinner Table Talks", "roundtable", "general_networking"]],
   gdc_2025: [["Web Shops and the New Rules of Game Commerce", "panel", "mobile_monetization"], ["Payments Infrastructure for Global Launches", "workshop", "technical_infrastructure"], ["Clubhouse: Publisher Open Mic", "roundtable", "indie_publishing"], ["Clubhouse: UA Playbooks", "panel", "ua_growth"]],
-  mau_2025: [["Mobile UA in a Post-IDFA World", "panel", "ua_growth"], ["D2C Web Shops for Mobile", "keynote", "mobile_monetization"], ["Live Ops Offers That Convert", "workshop", "mobile_monetization"], ["Payments for Global Mobile Launches", "panel", "technical_infrastructure"], ["Growth Happy Hour Lightning Talks", "roundtable", "general_networking"]],
+  mau_2025: [["Post-IDFA User Acquisition: What Actually Works in 2025", "panel", "ua_growth", 92, 4.8], ["Hybrid Monetization: Building a Stack That Earns 146% ROAS", "keynote", "mobile_monetization", 88, 4.6], ["The Rise of Web Shops & Direct-to-Player Commerce", "panel", "mobile_monetization", 95, 4.9], ["Retention-First Game Design in a UA-Cost Environment", "workshop", "ua_growth", 82, 4.4], ["LATAM as a Soft-Launch Market: A Data Deep-Dive", "panel", "mobile_monetization", 86, 4.5]],
   gamescom_latam_2025: [["Monetization Workshop for LATAM Mobile", "workshop", "mobile_monetization"], ["Brazil Mobile Roundtable", "roundtable", "mobile_monetization"], ["Local Payments: Pix and Beyond", "panel", "technical_infrastructure"]],
   pgc_toronto_2025: [["Monetization at Scale for Canadian Studios", "panel", "mobile_monetization"], ["Publisher Roundtable", "roundtable", "indie_publishing"]],
   big_festival_2025: [["Funding Paths for Brazilian Indies", "workshop", "indie_publishing"], ["Publisher Brunch Conversations", "roundtable", "indie_publishing"]],
@@ -328,11 +350,11 @@ const DELIVERED = {
 };
 Object.entries(DELIVERED).forEach(([eid, sess]) => {
   const e = byId[eid];
-  sess.forEach(([title, st, topic], i) => {
-    const eng = Math.max(3.5, Math.min(9.8, r1(e.avg_engagement_score + (rnd() - 0.5) * 1.2)));
+  sess.forEach(([title, st, topic, fixedEng, fixedSpk], i) => {
+    const eng = fixedEng != null ? fixedEng : Math.max(35, Math.min(98, Math.round(e.avg_engagement_score + (rnd() - 0.5) * 12)));
     const cap = st === "keynote" ? 300 : st === "panel" ? 150 : st === "workshop" ? 60 : 24;
-    const att = Math.round(cap * (0.55 + (eng / 10) * 0.4));
-    programming.push({ program_id: `prog${String(pid++).padStart(3, "0")}`, event_id: eid, session_title: title, session_type: st, topic_category: topic, topic_tags: [TOPIC_LABEL[topic].toLowerCase()], activation_id: e.activations[Math.min(i, e.activations.length - 1)].activation_id, status: "delivered", rationale: "Delivered session. Scores below are defined in the KPI glossary.", speaker_archetypes: [], suggested_speakers: [], confirmed_speakers: [REPS[i % REPS.length]], ai_generated: false, trend_sources: [], capacity: cap, attendance: att, engagement_score: eng, speaker_rating: r1(Math.max(3, Math.min(5, e.avg_speaker_rating + (rnd() - 0.5) * 0.5))), post_session_meetings: Math.max(0, Math.round((eng - 4) * (st === "roundtable" ? 1.6 : st === "workshop" ? 1.2 : 0.8))) });
+    const att = Math.round(cap * (0.55 + (eng / 100) * 0.4));
+    programming.push({ program_id: `prog${String(pid++).padStart(3, "0")}`, event_id: eid, session_title: title, session_type: st, topic_category: topic, topic_tags: [TOPIC_LABEL[topic].toLowerCase()], activation_id: e.activations[Math.min(i, e.activations.length - 1)].activation_id, status: "delivered", rationale: "Delivered session. Scores below are defined in the KPI glossary.", speaker_archetypes: [], suggested_speakers: [], confirmed_speakers: [REPS[i % REPS.length]], ai_generated: false, trend_sources: [], capacity: cap, attendance: att, engagement_score: eng, speaker_rating: fixedSpk != null ? fixedSpk : r1(Math.max(3, Math.min(5, e.avg_speaker_rating + (rnd() - 0.5) * 0.5))), post_session_meetings: Math.max(0, Math.round((eng / 10 - 4) * (st === "roundtable" ? 1.6 : st === "workshop" ? 1.2 : 0.8))) });
   });
 });
 write("content_programming.json", programming);
@@ -343,7 +365,7 @@ const RATIONALE = {
   gdc_2025: (e) => `Largest absolute pipeline generator ($${(e.pipeline_value_usd / 1e6).toFixed(1)}M) but highest absolute cost ($${(e.cost_estimate_usd / 1000).toFixed(0)}K). The Xsolla Clubhouse offsite delivered 2.1x more meetings per dollar than the Moscone booth, so shift budget from booth to clubhouse.`,
   mau_2025: (e) => `Highest mobile-focused pipeline in the portfolio ($${(e.pipeline_value_usd / 1e6).toFixed(1)}M, ${Math.round(e.conversion_rate * 1000) / 10}% conversion). Repeat attendance from LATAM mobile studios signals growing regional relevance. Invest more.`,
   gamescom_latam_2025: (e) => `Fastest-growing region with ${e.roi_multiple}x ROI. The Brazil Mobile Roundtable booked 11 meetings off 24 leads, a far better yield than the booth. Mobile monetization content converts at 34% here.`,
-  pax_east_2025: (e) => `Only ${e.roi_multiple}x ROI against ~37x for DICE. Consumer attendees rarely carry B2B budget: 3 meetings from 82 leads at $${(e.cost_estimate_usd / 1000).toFixed(0)}K. The gap is explained by format, not region. Pull back.`,
+  pax_east_2025: (e) => `Only ${e.roi_multiple}x ROI against ${byId.dice_2025.roi_multiple}x for DICE. Consumer attendees rarely carry B2B budget: ${e.meetings_booked} meetings from ${e.leads} leads at $${(e.cost_estimate_usd / 1000).toFixed(0)}K. The gap is explained by format, not region. Pull back.`,
   pax_west_2025: (e) => `${e.roi_multiple}x ROI, lowest conversion of any US event (${Math.round(e.conversion_rate * 1000) / 10}%). Consumer format again. Recommend cutting and redeploying budget to US roundtables.`,
   gamesbeat_2025: (e) => `Respectable ${e.roi_multiple}x ROI for a mid-size hybrid. AI-in-game-dev panel content drew attention but only 5 closed-won. Hold at current level and watch whether content converts better in year two.`,
   pgc_toronto_2025: (e) => `Highest conversion in the portfolio (${Math.round(e.conversion_rate * 1000) / 10}%) at $${(e.cost_estimate_usd / 1000).toFixed(1)}K total cost. The Publisher Roundtable generated 9 meetings from 12 leads. Every additional Canadian roundtable starts from this baseline.`,
@@ -352,11 +374,13 @@ const RATIONALE = {
   mexico_gs_2025: (e) => `Consumer format in a market with large gamer volume but near-zero B2B pipeline for Xsolla. Pull the booth and replace with a $48K mobile-focused roundtable for market entry.`,
   argentina_gs_2025: (e) => `Lowest ROI in the portfolio (${e.roi_multiple}x). Consumer booth, one closed-won deal. Reduce to minimal presence or cut.`,
   gamescom_latam_2026: () => `Year-two forecast tracks +18% pipeline on a proven mobile-monetization formula. Add the Payments Infrastructure Breakfast, since payments is the top gap in Brazilian game dev.`,
-  mau_2026: () => `Highest mobile ROI in the portfolio, growing year over year. Keep full investment; shift ~20% of booth budget to the off-site Happy Hour.`,
+  casual_connect_2026: () => `New to the portfolio, so there is no performance history. Casual and hybrid-casual studios overlap with the D2C web-shop pitch. Hold at a modest ~$100K and review after the first event.`,
   wig_panel_2026: () => `New association-panel format with no pipeline history. Treat as a low-cost ($14K) mindshare experiment and agree non-pipeline KPIs up front.`,
   big_festival_2026: () => `Year-two forecast of +15% pipeline. Anchor programming on Publisher Deal Math, the top-converting indie topic in LATAM Brazil.`,
   pax_west_2026: () => `Prior-year ROI of 3.4x does not justify a $142K booth. Only $15K spent so far, so cancelling now caps exposure. Strategy Engine recommends Pull Back.`,
-  pgc_toronto_2026: () => `Best conversion in the portfolio last year. Hold investment and expand the roundtable from 12 to 16 invites, while the format is still proving out.`,
+  devgamm_2026: () => `Mexico has a very large gamer base but Xsolla has near-zero B2B pipeline there. A ~$48K mobile-focused roundtable is the cheapest market entry in the portfolio. Invest.`,
+  nordic_toronto_2026: () => `Not yet planned: no attendee list, scope or budget approval. Hold until prep data exists, then decide using the Canadian roundtable results as the baseline.`,
+  argentina_gs_2026: () => `Prior-year consumer booth produced one closed-won deal and the lowest ROI in the portfolio. Reduce to minimal presence and redeploy budget to roundtables.`,
 };
 const COMPETITIVE = {
   US: "Illustrative, pending web-research refresh: satellite events and private meeting suites are increasingly displacing booth footprints at the large US conferences.",
@@ -423,17 +447,18 @@ const TARGET = {
   consolidate: { US: { large_conference: 0.5, intimate_roundtable: 0.35, consumer: 0, hybrid: 0.15 }, Canada: { large_conference: 0, intimate_roundtable: 0.5, consumer: 0, hybrid: 0.5 }, LATAM_Brazil: { large_conference: 0.5, intimate_roundtable: 0.5, consumer: 0, hybrid: 0 }, LATAM_Mexico_CALA: { large_conference: 0, intimate_roundtable: 1, consumer: 0, hybrid: 0 } },
 };
 const lerpSplit = (a, b, t) => { const o = {}; let sum = 0; FORMATS.forEach((f) => { o[f] = a[f] + (b[f] - a[f]) * t; sum += o[f]; }); FORMATS.forEach((f) => (o[f] = r2(o[f] / sum))); return o; };
+const pct1 = (n) => (Math.round(n * 1000) / 10).toFixed(1).replace(/\.0$/, "") + "%";
 const HEAD = {
-  US: "PAX East generated $4.32 per dollar spent vs. DICE Summit at $37.33. The 8.6x gap is explained by event format, not region.",
-  Canada: "PGC Toronto converts at 16.7%, the highest in the portfolio, at $72.5K total cost. Every additional Canadian roundtable starts from this baseline.",
+  US: `PAX East generated $${byId.pax_east_2025.roi_multiple} of pipeline per dollar spent vs. DICE Summit at $${byId.dice_2025.roi_multiple}. The ${r1(byId.dice_2025.roi_multiple / byId.pax_east_2025.roi_multiple)}x gap is explained by event format, not region.`,
+  Canada: `PGC Toronto converts at ${pct1(byId.pgc_toronto_2025.conversion_rate)}, the highest in the portfolio, at $${(byId.pgc_toronto_2025.cost_estimate_usd / 1000).toFixed(0)}K total cost. Every additional Canadian roundtable starts from this baseline.`,
   LATAM_Brazil: "Mobile monetization content converts at 34% in LATAM Brazil vs. 13% for general networking, making topic selection the single biggest lever for LATAM event ROI.",
-  LATAM_Mexico_CALA: "Mexico has a very large gamer base but Xsolla has near-zero B2B pipeline there today. A ~$48K mobile-focused roundtable is the cheapest market entry in the portfolio.",
+  LATAM_Mexico_CALA: "Mexico has a very large gamer base but Xsolla has near-zero B2B pipeline there today. A ~$48K DevGAMM Monterrey roundtable is the cheapest market entry in the portfolio.",
 };
 const RATION = {
   US: "Roundtable and invitation-only formats prove out. Expand to two and let the GDC Clubhouse model replace the booth as primary activation. Cut consumer shows.",
   Canada: "Small, high-conversion hybrid and roundtable formats outperform. Add a Montreal publisher roundtable targeting the Ubisoft/EA/Gameloft ecosystem.",
   LATAM_Brazil: "Pipeline quality is disproportionately high relative to investment. Roundtables book ~2x the meetings per dollar of the booth. Add one more focused on payments infrastructure.",
-  LATAM_Mexico_CALA: "Consumer shows produce volume without B2B pipeline. Replace with a mobile-focused Mexico City roundtable and keep Argentina to minimal presence.",
+  LATAM_Mexico_CALA: "Consumer shows produce volume without B2B pipeline. Replace with a mobile-focused DevGAMM Monterrey roundtable and keep Argentina to minimal presence.",
 };
 const regional = REG_KEYS.map((reg, ri_) => {
   const es = completed.filter((e) => e.region === reg);
@@ -461,7 +486,7 @@ const cadence = {}; events.forEach((e) => { const m = e.date.slice(0, 7); cadenc
 const portfolioSummary = { as_of: AS_OF, total_events: events.length, completed_events: completed.length, upcoming_events: events.length - completed.length, completed: agg(completed), spent_completed_usd: sumBy(completed, (e) => e.spent_usd), upcoming_budget_usd: sumBy(events.filter((e) => e.status === "upcoming"), (e) => e.budget_usd), upcoming_spent_usd: sumBy(events.filter((e) => e.status === "upcoming"), (e) => e.spent_usd), upcoming_forecast_pipeline_usd: sumBy(events.filter((e) => e.status === "upcoming"), (e) => e.forecast_pipeline_usd) };
 const summary = {
   executive_summary: `The 2025 Americas portfolio spent $${(base.cost / 1e6).toFixed(2)}M across ${completed.length} events and generated $${(base.pipe / 1e6).toFixed(1)}M in pipeline, a ${r1(baseRoi)}x blended ROI. Returns are concentrated: invitation-only and roundtable formats deliver multiples of what consumer shows do, and LATAM mobile monetization content converts at 34%. The primary recommendation (Optimize & Focus) holds budget flat, cuts consumer events, and reallocates toward roundtables and off-site activations. That lifts 12-month pipeline to $${(sp("optimize_focus", 12).projected_pipeline_value_usd / 1e6).toFixed(1)}M at a ${sp("optimize_focus", 12).projected_roi_multiple}x ROI.`,
-  top_3_priorities: ["Cut PAX West and reduce Argentina Game Show to minimal presence; redeploy the budget to roundtables", "Add two LATAM intimate roundtables (Brazil payments, Mexico City mobile) at ~$35-48K each", "Shift ~20% of booth budgets to off-site activations (clubhouse, dinners, happy hours) across all events"],
+  top_3_priorities: ["Cut PAX West and reduce Argentina Game Show to minimal presence; redeploy the budget to roundtables", "Add two LATAM intimate roundtables (Brazil payments, DevGAMM Monterrey mobile) at ~$35-48K each", "Shift ~20% of booth budgets to off-site activations (clubhouse, dinners, happy hours) across all events"],
   primary_scenario: "optimize_focus", generated_date: AS_OF, data_confidence: "medium", next_review_date: "2026-07-01",
   confidence_note: "Sample data generated at build time; replace with CRM-synced actuals before using for decisions.",
 };

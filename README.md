@@ -39,6 +39,10 @@ Outreach priority = `contact_type x 40 + pipeline_stage x 35 + recency x 25` (we
 
 ## Known gaps vs. the original
 
-- Numbers differ from the original screenshots: the original code and data were lost, so the dataset was regenerated.
-- Event dates are illustrative. No live web research was run (see the note above).
+- The original code and data were lost, so the dataset is regenerated. Figures read from the original screenshots are
+  matched where legible: DICE, GDC, MAU Vegas, PAX East and PGC Toronto 2025 (cost, leads, pipeline, ROI), MAU Vegas
+  activations, year-over-year and content recap, the 2026 upcoming roster and dates, and the activity tally.
+- The original screenshots disagreed on some ROI values between iterations; the later Strategy-page values are used.
+- Events and numbers not in any screenshot (e.g. Gamescom LATAM, GamesBeat, the Strategy scenarios) are invented.
+- Speaker names, attendee lists and CRM contacts are fabricated. No live web research was run (see the note above).
 - Deploys to Vercel as a standard Next.js app (no env vars needed).

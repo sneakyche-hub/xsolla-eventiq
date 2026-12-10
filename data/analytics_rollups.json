@@ -2,68 +2,96 @@
   "as_of": "2026-04-12",
   "portfolio": {
     "as_of": "2026-04-12",
-    "total_events": 18,
+    "total_events": 20,
     "completed_events": 12,
-    "upcoming_events": 6,
+    "upcoming_events": 8,
     "completed": {
       "events": 12,
-      "cost_usd": 1404500,
-      "leads": 847,
-      "meetings": 141,
-      "closed_won": 99,
-      "pipeline_usd": 22200000,
-      "conversion_rate": 0.12,
-      "roi_multiple": 15.8,
-      "cost_per_lead_usd": 1658,
-      "cost_per_closed_won_usd": 14187
+      "cost_usd": 1347400,
+      "leads": 578,
+      "meetings": 142,
+      "closed_won": 58,
+      "pipeline_usd": 19924000,
+      "conversion_rate": 0.1,
+      "roi_multiple": 14.8,
+      "cost_per_lead_usd": 2331,
+      "cost_per_closed_won_usd": 23231
     },
-    "spent_completed_usd": 1404500,
-    "upcoming_budget_usd": 599500,
-    "upcoming_spent_usd": 138000,
-    "upcoming_forecast_pipeline_usd": 12697000
+    "spent_completed_usd": 1347400,
+    "upcoming_budget_usd": 585000,
+    "upcoming_spent_usd": 86000,
+    "upcoming_forecast_pipeline_usd": 5272000
   },
   "per_event": [
     {
       "event_id": "dice_2025",
       "events": 1,
-      "cost_usd": 92000,
-      "leads": 63,
+      "cost_usd": 90000,
+      "leads": 32,
       "meetings": 12,
-      "closed_won": 7,
-      "pipeline_usd": 3430000,
-      "conversion_rate": 0.11,
+      "closed_won": 4,
+      "pipeline_usd": 3360000,
+      "conversion_rate": 0.13,
       "roi_multiple": 37.3,
-      "cost_per_lead_usd": 1460,
-      "cost_per_closed_won_usd": 13143,
-      "closed_won_usd": 986000
+      "cost_per_lead_usd": 2813,
+      "cost_per_closed_won_usd": 22500,
+      "closed_won_usd": 736000
     },
     {
       "event_id": "gdc_2025",
       "events": 1,
       "cost_usd": 363000,
-      "leads": 200,
+      "leads": 86,
       "meetings": 33,
-      "closed_won": 21,
-      "pipeline_usd": 4250000,
-      "conversion_rate": 0.11,
+      "closed_won": 9,
+      "pipeline_usd": 4233000,
+      "conversion_rate": 0.1,
       "roi_multiple": 11.7,
-      "cost_per_lead_usd": 1815,
-      "cost_per_closed_won_usd": 17286,
-      "closed_won_usd": 1138000
+      "cost_per_lead_usd": 4221,
+      "cost_per_closed_won_usd": 40333,
+      "closed_won_usd": 962000
     },
     {
       "event_id": "mau_2025",
       "events": 1,
-      "cost_usd": 172000,
-      "leads": 140,
-      "meetings": 21,
-      "closed_won": 25,
-      "pipeline_usd": 4900000,
-      "conversion_rate": 0.18,
-      "roi_multiple": 28.5,
-      "cost_per_lead_usd": 1229,
-      "cost_per_closed_won_usd": 6880,
-      "closed_won_usd": 1327000
+      "cost_usd": 158400,
+      "leads": 57,
+      "meetings": 22,
+      "closed_won": 3,
+      "pipeline_usd": 3939000,
+      "conversion_rate": 0.05,
+      "roi_multiple": 24.9,
+      "cost_per_lead_usd": 2779,
+      "cost_per_closed_won_usd": 52800,
+      "closed_won_usd": 739000
+    },
+    {
+      "event_id": "pax_east_2025",
+      "events": 1,
+      "cost_usd": 140000,
+      "leads": 42,
+      "meetings": 3,
+      "closed_won": 5,
+      "pipeline_usd": 787000,
+      "conversion_rate": 0.12,
+      "roi_multiple": 5.6,
+      "cost_per_lead_usd": 3333,
+      "cost_per_closed_won_usd": 28000,
+      "closed_won_usd": 178000
+    },
+    {
+      "event_id": "pgc_toronto_2025",
+      "events": 1,
+      "cost_usd": 46000,
+      "leads": 29,
+      "meetings": 15,
+      "closed_won": 5,
+      "pipeline_usd": 555000,
+      "conversion_rate": 0.17,
+      "roi_multiple": 12.1,
+      "cost_per_lead_usd": 1586,
+      "cost_per_closed_won_usd": 9200,
+      "closed_won_usd": 153000
     },
     {
       "event_id": "gamescom_latam_2025",
@@ -77,21 +105,7 @@
       "roi_multiple": 25.2,
       "cost_per_lead_usd": 1513,
       "cost_per_closed_won_usd": 9583,
-      "closed_won_usd": 711000
-    },
-    {
-      "event_id": "pax_east_2025",
-      "events": 1,
-      "cost_usd": 155000,
-      "leads": 82,
-      "meetings": 3,
-      "closed_won": 9,
-      "pipeline_usd": 670000,
-      "conversion_rate": 0.11,
-      "roi_multiple": 4.3,
-      "cost_per_lead_usd": 1890,
-      "cost_per_closed_won_usd": 17222,
-      "closed_won_usd": 181000
+      "closed_won_usd": 694000
     },
     {
       "event_id": "gamesbeat_2025",
@@ -105,7 +119,7 @@
       "roi_multiple": 17.6,
       "cost_per_lead_usd": 1889,
       "cost_per_closed_won_usd": 17000,
-      "closed_won_usd": 343000
+      "closed_won_usd": 366000
     },
     {
       "event_id": "big_festival_2025",
@@ -119,7 +133,7 @@
       "roi_multiple": 25.6,
       "cost_per_lead_usd": 977,
       "cost_per_closed_won_usd": 7167,
-      "closed_won_usd": 259000
+      "closed_won_usd": 211000
     },
     {
       "event_id": "pax_west_2025",
@@ -133,21 +147,7 @@
       "roi_multiple": 3.4,
       "cost_per_lead_usd": 2295,
       "cost_per_closed_won_usd": 35000,
-      "closed_won_usd": 102000
-    },
-    {
-      "event_id": "pgc_toronto_2025",
-      "events": 1,
-      "cost_usd": 72500,
-      "leads": 30,
-      "meetings": 15,
-      "closed_won": 5,
-      "pipeline_usd": 1900000,
-      "conversion_rate": 0.17,
-      "roi_multiple": 26.2,
-      "cost_per_lead_usd": 2417,
-      "cost_per_closed_won_usd": 14500,
-      "closed_won_usd": 463000
+      "closed_won_usd": 123000
     },
     {
       "event_id": "mexico_gs_2025",
@@ -161,7 +161,7 @@
       "roi_multiple": 4.7,
       "cost_per_lead_usd": 1500,
       "cost_per_closed_won_usd": 30000,
-      "closed_won_usd": 66000
+      "closed_won_usd": 72000
     },
     {
       "event_id": "argentina_gs_2025",
@@ -175,7 +175,7 @@
       "roi_multiple": 4,
       "cost_per_lead_usd": 1303,
       "cost_per_closed_won_usd": 43000,
-      "closed_won_usd": 34000
+      "closed_won_usd": 22000
     },
     {
       "event_id": "migs_2025",
@@ -189,7 +189,7 @@
       "roi_multiple": 9.7,
       "cost_per_lead_usd": 1939,
       "cost_per_closed_won_usd": 32000,
-      "closed_won_usd": 114000
+      "closed_won_usd": 139000
     }
   ],
   "by_region": [
@@ -197,15 +197,29 @@
       "key": "US",
       "label": "US",
       "events": 6,
-      "cost_usd": 1007000,
-      "leads": 591,
-      "meetings": 85,
-      "closed_won": 71,
-      "pipeline_usd": 15230000,
-      "conversion_rate": 0.12,
-      "roi_multiple": 15.1,
-      "cost_per_lead_usd": 1704,
-      "cost_per_closed_won_usd": 14183
+      "cost_usd": 976400,
+      "leads": 323,
+      "meetings": 86,
+      "closed_won": 30,
+      "pipeline_usd": 14299000,
+      "conversion_rate": 0.09,
+      "roi_multiple": 14.6,
+      "cost_per_lead_usd": 3023,
+      "cost_per_closed_won_usd": 32547
+    },
+    {
+      "key": "Canada",
+      "label": "Canada",
+      "events": 2,
+      "cost_usd": 110000,
+      "leads": 62,
+      "meetings": 22,
+      "closed_won": 7,
+      "pipeline_usd": 1175000,
+      "conversion_rate": 0.11,
+      "roi_multiple": 10.7,
+      "cost_per_lead_usd": 1774,
+      "cost_per_closed_won_usd": 15714
     },
     {
       "key": "LATAM_Brazil",
@@ -220,20 +234,6 @@
       "roi_multiple": 25.3,
       "cost_per_lead_usd": 1317,
       "cost_per_closed_won_usd": 8778
-    },
-    {
-      "key": "Canada",
-      "label": "Canada",
-      "events": 2,
-      "cost_usd": 136500,
-      "leads": 63,
-      "meetings": 22,
-      "closed_won": 7,
-      "pipeline_usd": 2520000,
-      "conversion_rate": 0.11,
-      "roi_multiple": 18.5,
-      "cost_per_lead_usd": 2167,
-      "cost_per_closed_won_usd": 19500
     },
     {
       "key": "LATAM_Mexico_CALA",
@@ -252,30 +252,43 @@
   ],
   "by_focus": [
     {
+      "key": "pc_console",
+      "events": 3,
+      "cost_usd": 294000,
+      "leads": 107,
+      "meetings": 22,
+      "closed_won": 11,
+      "pipeline_usd": 4767000,
+      "conversion_rate": 0.1,
+      "roi_multiple": 16.2,
+      "cost_per_lead_usd": 2748,
+      "cost_per_closed_won_usd": 26727
+    },
+    {
       "key": "general",
-      "events": 7,
-      "cost_usd": 938000,
-      "leads": 524,
-      "meetings": 69,
-      "closed_won": 49,
-      "pipeline_usd": 10780000,
-      "conversion_rate": 0.09,
-      "roi_multiple": 11.5,
-      "cost_per_lead_usd": 1790,
-      "cost_per_closed_won_usd": 19143
+      "events": 5,
+      "cost_usd": 691000,
+      "leads": 265,
+      "meetings": 54,
+      "closed_won": 21,
+      "pipeline_usd": 6663000,
+      "conversion_rate": 0.08,
+      "roi_multiple": 9.6,
+      "cost_per_lead_usd": 2608,
+      "cost_per_closed_won_usd": 32905
     },
     {
       "key": "mobile",
       "events": 3,
-      "cost_usd": 359500,
-      "leads": 246,
-      "meetings": 55,
-      "closed_won": 42,
-      "pipeline_usd": 9700000,
-      "conversion_rate": 0.17,
-      "roi_multiple": 27,
-      "cost_per_lead_usd": 1461,
-      "cost_per_closed_won_usd": 8560
+      "cost_usd": 319400,
+      "leads": 162,
+      "meetings": 56,
+      "closed_won": 20,
+      "pipeline_usd": 7394000,
+      "conversion_rate": 0.12,
+      "roi_multiple": 23.1,
+      "cost_per_lead_usd": 1972,
+      "cost_per_closed_won_usd": 15970
     },
     {
       "key": "indie",
@@ -289,101 +302,88 @@
       "roi_multiple": 25.6,
       "cost_per_lead_usd": 977,
       "cost_per_closed_won_usd": 7167
-    },
-    {
-      "key": "pc_console",
-      "events": 1,
-      "cost_usd": 64000,
-      "leads": 33,
-      "meetings": 7,
-      "closed_won": 2,
-      "pipeline_usd": 620000,
-      "conversion_rate": 0.06,
-      "roi_multiple": 9.7,
-      "cost_per_lead_usd": 1939,
-      "cost_per_closed_won_usd": 32000
     }
   ],
   "by_format": [
     {
       "key": "intimate_roundtable",
       "events": 1,
-      "cost_usd": 92000,
-      "leads": 63,
+      "cost_usd": 90000,
+      "leads": 32,
       "meetings": 12,
-      "closed_won": 7,
-      "pipeline_usd": 3430000,
-      "conversion_rate": 0.11,
+      "closed_won": 4,
+      "pipeline_usd": 3360000,
+      "conversion_rate": 0.13,
       "roi_multiple": 37.3,
-      "cost_per_lead_usd": 1460,
-      "cost_per_closed_won_usd": 13143
+      "cost_per_lead_usd": 2813,
+      "cost_per_closed_won_usd": 22500
     },
     {
       "key": "large_conference",
       "events": 4,
-      "cost_usd": 714000,
-      "leads": 449,
-      "meetings": 80,
-      "closed_won": 60,
-      "pipeline_usd": 12670000,
-      "conversion_rate": 0.13,
-      "roi_multiple": 17.7,
-      "cost_per_lead_usd": 1590,
-      "cost_per_closed_won_usd": 11900
+      "cost_usd": 700400,
+      "leads": 252,
+      "meetings": 81,
+      "closed_won": 26,
+      "pipeline_usd": 11692000,
+      "conversion_rate": 0.1,
+      "roi_multiple": 16.7,
+      "cost_per_lead_usd": 2779,
+      "cost_per_closed_won_usd": 26938
     },
     {
       "key": "consumer",
       "events": 4,
-      "cost_usd": 398000,
-      "leads": 216,
+      "cost_usd": 383000,
+      "leads": 176,
       "meetings": 10,
-      "closed_won": 16,
-      "pipeline_usd": 1600000,
+      "closed_won": 12,
+      "pipeline_usd": 1717000,
       "conversion_rate": 0.07,
-      "roi_multiple": 4,
-      "cost_per_lead_usd": 1843,
-      "cost_per_closed_won_usd": 24875
+      "roi_multiple": 4.5,
+      "cost_per_lead_usd": 2176,
+      "cost_per_closed_won_usd": 31917
     },
     {
       "key": "hybrid",
       "events": 3,
-      "cost_usd": 200500,
-      "leads": 119,
+      "cost_usd": 174000,
+      "leads": 118,
       "meetings": 39,
       "closed_won": 16,
-      "pipeline_usd": 4500000,
-      "conversion_rate": 0.13,
-      "roi_multiple": 22.4,
-      "cost_per_lead_usd": 1685,
-      "cost_per_closed_won_usd": 12531
+      "pipeline_usd": 3155000,
+      "conversion_rate": 0.14,
+      "roi_multiple": 18.1,
+      "cost_per_lead_usd": 1475,
+      "cost_per_closed_won_usd": 10875
     }
   ],
   "by_event_type": [
     {
       "key": "industry_B2B",
       "events": 6,
-      "cost_usd": 878500,
-      "leads": 542,
-      "meetings": 107,
-      "closed_won": 72,
-      "pipeline_usd": 18000000,
-      "conversion_rate": 0.13,
-      "roi_multiple": 20.5,
-      "cost_per_lead_usd": 1621,
-      "cost_per_closed_won_usd": 12201
+      "cost_usd": 836400,
+      "leads": 313,
+      "meetings": 108,
+      "closed_won": 35,
+      "pipeline_usd": 15607000,
+      "conversion_rate": 0.11,
+      "roi_multiple": 18.7,
+      "cost_per_lead_usd": 2672,
+      "cost_per_closed_won_usd": 23897
     },
     {
       "key": "consumer",
       "events": 4,
-      "cost_usd": 398000,
-      "leads": 216,
+      "cost_usd": 383000,
+      "leads": 176,
       "meetings": 10,
-      "closed_won": 16,
-      "pipeline_usd": 1600000,
+      "closed_won": 12,
+      "pipeline_usd": 1717000,
       "conversion_rate": 0.07,
-      "roi_multiple": 4,
-      "cost_per_lead_usd": 1843,
-      "cost_per_closed_won_usd": 24875
+      "roi_multiple": 4.5,
+      "cost_per_lead_usd": 2176,
+      "cost_per_closed_won_usd": 31917
     },
     {
       "key": "hybrid",
@@ -403,66 +403,66 @@
     {
       "type": "onsite",
       "activations": 12,
-      "cost_usd": 945000,
+      "cost_usd": 901000,
       "meetings": 73,
-      "leads": 593,
-      "cost_per_meeting_usd": 12945,
-      "meetings_per_100k": 7.7,
-      "leads_per_100k": 62.8
+      "leads": 418,
+      "cost_per_meeting_usd": 12342,
+      "meetings_per_100k": 8.1,
+      "leads_per_100k": 46.4
     },
     {
       "type": "offsite",
-      "activations": 8,
-      "cost_usd": 347000,
-      "meetings": 68,
-      "leads": 254,
-      "cost_per_meeting_usd": 5103,
-      "meetings_per_100k": 19.6,
-      "leads_per_100k": 73.2
+      "activations": 9,
+      "cost_usd": 353400,
+      "meetings": 69,
+      "leads": 160,
+      "cost_per_meeting_usd": 5122,
+      "meetings_per_100k": 19.5,
+      "leads_per_100k": 45.3
     }
   ],
   "rep_leaderboard": [
     {
-      "rep": "Diego Fontana",
-      "interactions": 127,
-      "conversations": 52,
-      "meetings_booked": 28,
-      "demos": 18
-    },
-    {
       "rep": "Hannah Cole",
-      "interactions": 153,
-      "conversations": 63,
-      "meetings_booked": 24,
-      "demos": 24
+      "interactions": 116,
+      "conversations": 42,
+      "meetings_booked": 38,
+      "demos": 12
     },
     {
       "rep": "Jordan Blake",
-      "interactions": 130,
-      "conversations": 58,
-      "meetings_booked": 24,
-      "demos": 14
-    },
-    {
-      "rep": "Tomas Reyes",
-      "interactions": 146,
-      "conversations": 60,
-      "meetings_booked": 23,
-      "demos": 25
+      "interactions": 97,
+      "conversations": 42,
+      "meetings_booked": 26,
+      "demos": 11
     },
     {
       "rep": "Marcus Hale",
-      "interactions": 143,
-      "conversations": 67,
-      "meetings_booked": 21,
-      "demos": 22
+      "interactions": 104,
+      "conversations": 38,
+      "meetings_booked": 25,
+      "demos": 17
     },
     {
       "rep": "Priya Nair",
-      "interactions": 148,
-      "conversations": 65,
-      "meetings_booked": 21,
-      "demos": 25
+      "interactions": 105,
+      "conversations": 40,
+      "meetings_booked": 18,
+      "demos": 18
+    },
+    {
+      "rep": "Tomas Reyes",
+      "interactions": 90,
+      "conversations": 32,
+      "meetings_booked": 18,
+      "demos": 17
+    },
+    {
+      "rep": "Diego Fontana",
+      "interactions": 86,
+      "conversations": 32,
+      "meetings_booked": 17,
+      "demos": 16
     }
   ],
   "monthly_cadence": [
@@ -483,7 +483,7 @@
     },
     {
       "month": "2025-05",
-      "completed": 2,
+      "completed": 3,
       "upcoming": 0
     },
     {
@@ -493,11 +493,6 @@
     },
     {
       "month": "2025-08",
-      "completed": 1,
-      "upcoming": 0
-    },
-    {
-      "month": "2025-09",
       "completed": 1,
       "upcoming": 0
     },
@@ -512,36 +507,31 @@
       "upcoming": 0
     },
     {
-      "month": "2026-04",
-      "completed": 0,
-      "upcoming": 1
-    },
-    {
       "month": "2026-06",
       "completed": 0,
-      "upcoming": 2
-    },
-    {
-      "month": "2026-07",
-      "completed": 0,
-      "upcoming": 1
-    },
-    {
-      "month": "2026-08",
-      "completed": 0,
-      "upcoming": 1
+      "upcoming": 3
     },
     {
       "month": "2026-09",
       "completed": 0,
+      "upcoming": 2
+    },
+    {
+      "month": "2026-10",
+      "completed": 0,
       "upcoming": 1
+    },
+    {
+      "month": "2026-11",
+      "completed": 0,
+      "upcoming": 2
     }
   ],
   "strategy_summary": {
-    "executive_summary": "The 2025 Americas portfolio spent $1.40M across 12 events and generated $22.2M in pipeline, a 15.8x blended ROI. Returns are concentrated: invitation-only and roundtable formats deliver multiples of what consumer shows do, and LATAM mobile monetization content converts at 34%. The primary recommendation (Optimize & Focus) holds budget flat, cuts consumer events, and reallocates toward roundtables and off-site activations. That lifts 12-month pipeline to $27.8M at a 19.8x ROI.",
+    "executive_summary": "The 2025 Americas portfolio spent $1.35M across 12 events and generated $19.9M in pipeline, a 14.8x blended ROI. Returns are concentrated: invitation-only and roundtable formats deliver multiples of what consumer shows do, and LATAM mobile monetization content converts at 34%. The primary recommendation (Optimize & Focus) holds budget flat, cuts consumer events, and reallocates toward roundtables and off-site activations. That lifts 12-month pipeline to $24.9M at a 18.5x ROI.",
     "top_3_priorities": [
       "Cut PAX West and reduce Argentina Game Show to minimal presence; redeploy the budget to roundtables",
-      "Add two LATAM intimate roundtables (Brazil payments, Mexico City mobile) at ~$35-48K each",
+      "Add two LATAM intimate roundtables (Brazil payments, DevGAMM Monterrey mobile) at ~$35-48K each",
       "Shift ~20% of booth budgets to off-site activations (clubhouse, dinners, happy hours) across all events"
     ],
     "primary_scenario": "optimize_focus",

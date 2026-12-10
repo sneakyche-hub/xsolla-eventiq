@@ -20,7 +20,7 @@ export default function SmartPrep({ options, event, match, programs, signal }) {
     <div className="animate-fade-in">
       <PageHeader title="Smart Prep" sub="Pre-event planner · CRM overlap · outreach gaps · content programming"
         right={<select aria-label="Select event" value={event.event_id} onChange={(e) => router.push(`/prep?event=${e.target.value}`)} className="rounded-lg border border-accent/50 bg-base px-3 py-2 text-[13px] text-accent outline-none">
-          {options.map((o) => <option key={o.id} value={o.id}>{o.name} · {fmtDate(o.date)}</option>)}</select>} />
+          {options.map((o) => <option key={o.id} value={o.id}>{o.name} · {fmtDate(o.date)}{o.noData ? " · No data" : ""}</option>)}</select>} />
 
       <section className="card card-pad">
         <div className="flex flex-wrap items-start justify-between gap-4">
